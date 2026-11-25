@@ -1,10 +1,12 @@
 \chapter{Redes Neuronales Gráficas}\label{cap:redes}
 
-El Capítulo~\ref{cap:graficasysuperficies} estableció las representaciones combinatorias de las superficies mediante complejos simpliciales y gráficas. El presente capítulo introduce los modelos neuronales que permiten transformar los atributos de esas representaciones en predicciones. Se estudian primero las capas y su entrenamiento, después las operaciones locales de las redes convolucionales y, finalmente, la agregación de información sobre vecindarios de una gráfica.
+En las últimas décadas, las redes neuronales se han consolidado como herramientas fundamentales del aprendizaje automático por su capacidad para identificar patrones complejos y aprender representaciones a partir de los datos. El desarrollo de arquitecturas que incorporan relaciones espaciales y de adyacencia ha extendido su aplicación a dominios con estructuras geométricas y combinatorias, como las gráficas.
 
-Esta organización proporciona los fundamentos para distinguir dos etapas posteriores: el muestreo del Capítulo~\ref{cap:muestreo}, que modifica la representación de entrada, y la clasificación del Capítulo~\ref{cap:resultados}, que utiliza representaciones aprendidas. En particular, será necesario diferenciar las coordenadas de los nodos de sus encajes, y la equivarianza de las capas de la invarianza de una predicción global. La Figura~\ref{fig:red_neuronal_multicapa} muestra la composición de capas que sirve como punto de partida.
+A partir de los fundamentos sobre superficies, complejos simpliciales y gráficas introducidos en el Capítulo~\ref{cap:graficasysuperficies}, el presente capítulo estudia los modelos neuronales que permiten extraer y transformar información relevante para la clasificación de estas representaciones. Para ello, se presentan los fundamentos de las redes neuronales y su entrenamiento, las operaciones locales de las redes convolucionales y,finalmente, las redes neuronales gráficas, caracterizadas por la agregación de información entre nodos adyacentes.
 
-Los fundamentos de redes neuronales y convoluciones se presentan siguiendo \cite{Goodfellow-et-al-2016}; el tratamiento de las redes neuronales gráficas se apoya en \cite{graph_representation_learning}.
+Estos conceptos establecen las bases teóricas para los procedimientos de muestreo y clasificación desarrollados en los capítulos~\ref{cap:muestreo} y~\ref{cap:resultados}, respectivamente. En particular, se distingue entre las coordenadas geométricas y las representaciones aprendidas, así como entre la equivarianza de las operaciones y la invarianza de las predicciones globales.
+
+Como punto de partida, la Figura~\ref{fig:red_neuronal_multicapa} ilustra la estructura de una red neuronal multicapa. La exposición de los fundamentos neuronales y convolucionales sigue a \cite{Goodfellow-et-al-2016},mientras que el estudio de las redes neuronales gráficas se apoya en \cite{graph_representation_learning}.
 
 \begin{figure}[H]
     \centering
@@ -29,7 +31,8 @@ Los fundamentos de redes neuronales y convoluciones se presentan siguiendo \cite
 \section{Redes Neuronales}
 
 \subsection{Conceptos básicos}
-Una red neuronal se construye mediante la composición de transformaciones parametrizadas y funciones de activación. Estas operaciones aparecen tanto en los clasificadores como en las funciones que generan y actualizan mensajes sobre gráficas. Se comienza con el perceptrón como modelo de decisión binaria y después se generaliza su transformación afín a capas con activaciones adecuadas para el entrenamiento.
+Una red neuronal puede entenderse mediante la composición de transformaciones parametrizadas y funciones de activación. Estas operaciones aparecen tanto en los clasificadores como en las funciones que generan y actualizan mensajes sobre gráficas. 
+A continuación daremos la definición formal del perceptrón como modelo de decisión binaria y después se generaliza su transformación afín a capas con activaciones adecuadas para el entrenamiento.
 
 \begin{definition}[Perceptrón]
 \label{def:perceptron}
@@ -109,7 +112,7 @@ Una red neuronal se construye mediante la composición de transformaciones param
 \end{figure}
 
 
-El perceptrón de la Definición~\ref{def:perceptron} separa las entradas mediante el hiperplano $\mathbf w^T\mathbf x+b=0$, cuando $\mathbf w\neq0$. Las Figuras~\ref{fig:perceptron} y~\ref{fig:clasificador_lineal} muestran su operación y su frontera de decisión. La activación escalón da una salida binaria; las capas siguientes utilizan otras activaciones para construir modelos entrenables mediante gradientes.
+El perceptrón de la definición~\ref{def:perceptron} separa las entradas mediante el hiperplano $\mathbf w^T\mathbf x+b=0$, cuando $\mathbf w\neq0$. Las Figuras~\ref{fig:perceptron} y~\ref{fig:clasificador_lineal} muestran su operación y su frontera de decisión. La activación escalón da una salida binaria; las capas siguientes utilizan otras activaciones para construir modelos entrenables mediante gradientes.
 
 \begin{figure}[H]
     \centering
@@ -158,7 +161,8 @@ El perceptrón de la Definición~\ref{def:perceptron} separa las entradas median
     \label{fig:clasificador_lineal}
 \end{figure}
 
-La capa densa generaliza la combinación afín del perceptrón a varias unidades. La no linealidad se aplica después de esta combinación, como se ilustra en la Figura~\ref{fig:capa_red_neuronal}.
+Con el perceptrón definido, podemos construir redes neuronales más complejas al combinar múltiples perceptrones en capas.
+La capa densa, cómo lo veremos a continuación, generaliza la combinación afín del perceptrón a varias unidades. La no linealidad se aplica después de esta combinación, como se ilustra en la Figura~\ref{fig:capa_red_neuronal}.
 
 \begin{definition}[Capa densa de una red neuronal]
 \label{def:capa-densa}
@@ -259,7 +263,7 @@ La capa densa generaliza la combinación afín del perceptrón a varias unidades
     \end{itemize}
 \end{observation}
 
-La composición de las capas de la Definición~\ref{def:capa-densa} determina la red completa. En este contexto, una red formada por capas densas se denomina también perceptrón multicapa (MLP).
+Con la definición anterior podemos ahora entender y definir formalmente cómo se compone una red neuronal,la composición de las capas de la definición~\ref{def:capa-densa} determina la red completa. En este contexto, una red formada por capas densas se denomina también perceptrón multicapa (MLP).
 
 \begin{definition}[Red neuronal]
 \label{def:red-neuronal}
@@ -349,6 +353,7 @@ La capa $f^{(L)}$ es la capa de salida y las capas $f^{(1)},\ldots,f^{(L-1)}$ so
 \subsection{Entrenamiento de redes neuronales}
 
 Entrenar una red consiste en ajustar sus parámetros a partir de observaciones etiquetadas. Se distinguirán la pérdida de una predicción, su promedio en la distribución de datos y el promedio calculable sobre el conjunto de entrenamiento. Esta distinción permite interpretar la evaluación de clasificación del Capítulo~\ref{cap:resultados} sin identificar el error de entrenamiento con el comportamiento en datos no utilizados para ajustar el modelo.
+A continuación, presentamos las definiciones formales de los conceptos involucrados en el entrenamiento de redes neuronales.
 
 \begin{definition}[Conjunto de entrenamiento]
 \label{def:conjunto-entrenamiento}
@@ -391,6 +396,7 @@ asociada a un dato de entrenamiento $(x_i,y_i)$ está dada por
 \end{definition}
 
 La pérdida puntual se promedia respecto de una distribución de probabilidad para formular el objetivo poblacional del aprendizaje. Se denota esta distribución por $\mathbb P$, reservando $\mathcal D$ para la colección finita de observaciones.
+De manera teórica, este objetivo puede obtenerse a través de la \textbf{función de riesgo}.
 
 \begin{definition}[Función de riesgo]
 \label{def:riesgo-esperado}
@@ -527,24 +533,26 @@ Notamos que el descenso por gradiente es un método iterativo que busca minimiza
 De esta forma podemos describir formalmente el algoritmo de actualización  de parámetros por medio del descenso de gradiente.
 
 \begin{algorithm}[H]
-\caption{Actualización por descenso del gradiente}\label{alg:descenso-gradiente}
-\begin{algorithmic}[1]
-\Require Objetivo diferenciable $J:\mathbb R^n\to\mathbb R$, $T\geq1$, $\eta>0$, $\theta^{(0)}$
-\For{$t=0,\ldots,T-1$}
-    \State $g\gets\nabla J(\theta^{(t)})$
-    \If{$g=0$}
-        \State \Return $\theta^{(t)}$
-    \EndIf
-    \State $\theta^{(t+1)}\gets\theta^{(t)}-\eta g$
-\EndFor
-\State \Return $\theta^{(T)}$
-\end{algorithmic}
+    \caption{Algoritmo de actualización GD}\label{alg:descenso-gradiente}
+    \begin{algorithmic}
+        \Inputs{ $J:\Theta \longrightarrow \mathbb{R}$, $\mathbf{T} > 0$ número de iteraciones, $\eta$ rango de aprendizaje.}
+        \Initialize{Seleccionar $\theta ^ {(0)} \in \Theta$ aleatoriamente.}
+        \For{$t \in \{1,\dotsc,\mathbf{T}\}$}
+        \State Calcular $R(\theta ^{(t)})$, $\nabla_{\theta^{(T)}}R(\theta ^{(t)})$
+        \If{$\nabla_{\theta^{(T)}}R(\theta ^{(t)}) \neq$  0}
+        \State $\theta ^{(t+1)} \gets \theta^{(t)} - \eta \nabla_{\theta^{(t)}}R(\theta ^{(t)})$
+        \Else
+        \State Fin del algoritmo
+        \EndIf
+        \EndFor
+    \end{algorithmic}
 \end{algorithm}
+\noindent
 
 En el entrenamiento puede tomarse $J=\widehat{\mathcal R}$. El Algoritmo~\ref{alg:descenso-gradiente} presupone que se conoce su gradiente; la retropropagación permite calcularlo a través de las capas sin ser, por sí misma, una regla de actualización de parámetros.
 
 \subsection{Backpropagation}
-La \textbf{retropropagación} (\textit{backpropagation}) aplica la regla de la cadena para calcular las derivadas de la pérdida respecto de los parámetros. Se separan el cálculo de activaciones, la propagación de derivadas y la actualización mediante un optimizador. La Figura~\ref{fig:backpropagation} ilustra estos recorridos para una red con una capa oculta.
+La \textbf{retropropagación} (\textit{backpropagation}) es un método eficiente para calcular los gradientes de la función de pérdida con respecto a los parámetros de una red neuronal.Este algoritmo aplica la regla de la cadena para calcular las derivadas de la pérdida respecto de los parámetros. Se separan el cálculo de activaciones, la propagación de derivadas y la actualización mediante un optimizador. La Figura~\ref{fig:backpropagation} ilustra estos recorridos para una red con una capa oculta.
 
 \begin{figure}[H]
     \centering
@@ -671,19 +679,40 @@ La \textbf{retropropagación} (\textit{backpropagation}) aplica la regla de la c
 \end{figure}
 \newpage
 \begin{definition}[Gradiente de la función de riesgo empírico]
-\label{def:gradiente-riesgo-empirico}
-Se agrupan las entradas de las matrices de pesos y los sesgos en un vector $\theta\in\mathbb R^p$. Si las pérdidas compuestas son diferenciables respecto de este vector, entonces
-\[
-\nabla_\theta\widehat{\mathcal R}(\theta)
-=\frac1N\sum_{i=1}^{N}\nabla_\theta\ell\bigl(y_i,f(x_i;\theta)\bigr).
-\]
-Si, además, la red es diferenciable respecto de sus parámetros y la pérdida respecto de la predicción, la regla de la cadena da
-\[
-\nabla_\theta\ell\bigl(y_i,f(x_i;\theta)\bigr)
-=\bigl(D_\theta f(x_i;\theta)\bigr)^T
-\left.\nabla_{\hat y}\ell(y_i,\hat y)\right|_{\hat y=f(x_i;\theta)},
-\]
-donde $D_\theta f\in\mathbb R^{n_L\times p}$ es el jacobiano respecto de todos los parámetros de la red.
+    \label{def:gradiente-riesgo-empirico}
+
+    Sea $f(\,\cdot\,;\theta):\mathcal{X}\longrightarrow\mathbb{R}^{n_L}$
+    una red neuronal de $L$ capas, parametrizada por un vector
+    $\theta\in\Theta\subseteq\mathbb{R}^p$, que agrupa los pesos y
+    sesgos de cada una de sus capas.
+
+    Dado un conjunto de entrenamiento
+    $\mathcal{D}=\{(x_i,y_i)\}_{i=1}^{N}$ y una función de pérdida
+    $\ell$, suponiendo que las pérdidas compuestas son diferenciables
+    respecto de $\theta$, el \textbf{gradiente de la función de
+    riesgo empírico} se define como
+    \[
+        \nabla_\theta\widehat{\mathcal{R}}(\theta)
+        =\frac{1}{N}\sum_{i=1}^{N}
+        \nabla_\theta\ell\bigl(y_i,f(x_i;\theta)\bigr).
+    \]
+
+    Si además la red es diferenciable respecto de sus parámetros
+    y la función de pérdida respecto de la predicción, el gradiente
+    de la pérdida correspondiente a cada ejemplo $(x_i,y_i)$
+    se obtiene mediante la regla de la cadena:
+    \[
+        \nabla_\theta\ell\bigl(y_i,f(x_i;\theta)\bigr)
+        =
+        \bigl(D_\theta f(x_i;\theta)\bigr)^T
+        \left.
+        \nabla_{\hat y}\ell(y_i,\hat y)
+        \right|_{\hat y=f(x_i;\theta)},
+    \]
+    donde $D_\theta f(x_i;\theta)\in\mathbb{R}^{n_L\times p}$
+    representa la matriz jacobiana de la salida de la red
+    respecto de sus parámetros.
+
 \end{definition}
 
 La Definición~\ref{def:gradiente-riesgo-empirico} permite calcular el gradiente por observación y promediarlo. Para obtenerlo sin formar el jacobiano completo, se recorre la composición de capas en sentido inverso. A continuación se supone que cada activación se aplica componente a componente y es diferenciable en las preactivaciones consideradas.
@@ -719,32 +748,45 @@ El primer producto es exterior y tiene las dimensiones de $\mathbf W^{(l)}$. Tod
 El Algoritmo~\ref{alg:backpropagation} combina estas operaciones con una actualización por observación. Esta variante se denomina descenso estocástico del gradiente cuando las observaciones se seleccionan aleatoriamente. Promediar los gradientes de todas las observaciones recupera el gradiente del riesgo empírico; promediar sólo un lote da la actualización por minilotes.
 
 \begin{algorithm}[H]
-\caption{Retropropagación y actualización por observación}
-\label{alg:backpropagation}
-\begin{algorithmic}[1]
-\Require Datos $\mathcal D$, capas $L$, épocas $T$, tasa $\eta>0$ y parámetros iniciales
-\For{cada época $t=1,\ldots,T$}
-    \For{cada observación $(\mathbf x,y)$ en el orden elegido para la época}
-        \State $\mathbf h^{(0)}\gets\mathbf x$
-        \For{$l=1,\ldots,L$}
-            \State $\mathbf z^{(l)}\gets\mathbf W^{(l)}\mathbf h^{(l-1)}+\mathbf b^{(l)}$
-            \State $\mathbf h^{(l)}\gets\sigma(\mathbf z^{(l)})$
+    \caption{Algoritmo Backpropagation}
+    \label{alg:backpropagation}
+    \begin{algorithmic}[1]
+        \State \textbf{Initialize} Inicializamos pesos $W^{[l]}$ y bias $b^{[l]}$ de manera aleatoria para cada capa $l = 1, \dots, L$
+
+        \For{cada época}
+        \For{cada ejemplo de entrenamiento $(x, y)$}
+
+        \State \textbf{Propagación hacía adelante}:
+        \State Asignamos $a^{[0]} = x$
+        \For{each layer $l = 1, \dots, L$}
+        \State $z^{[l]} = W^{[l]} a^{[l-1]} + b^{[l]}$
+        \State $a^{[l]} = g(z^{[l]})$
         \EndFor
-        \State Calcular $\ell(y,\mathbf h^{(L)})$
-        \State $\delta^{(L)}\gets\nabla_{\mathbf h^{(L)}}\ell(y,\mathbf h^{(L)})\odot\sigma'(\mathbf z^{(L)})$
-        \For{$l=L-1,\ldots,1$}
-            \State $\delta^{(l)}\gets(\mathbf W^{(l+1)})^T\delta^{(l+1)}\odot\sigma'(\mathbf z^{(l)})$
+
+        \State \textbf{Calculamos la pérdida} $J(a^{[L]}, y)$
+
+        \State \textbf{Backward Pass}:
+        \State Calculamos el error para cada capa de salida:
+        \State $\delta^{[L]} = \frac{\partial J}{\partial a^{[L]}} \cdot g'(z^{[L]})$
+
+        \For{cada capa $l = L-1, \dots, 1$}
+        \State Propagación del error hacía atrás:
+        \State $\delta^{[l]} = (W^{[l+1]})^\top \delta^{[l+1]} \cdot g'(z^{[l]})$
+        \State Calculamos los gradientes:
+        \State $\frac{\partial J}{\partial W^{[l]}} = \delta^{[l]} \cdot (a^{[l-1]})^\top$
+        \State $\frac{\partial J}{\partial b^{[l]}} = \delta^{[l]}$
         \EndFor
-        \For{$l=1,\ldots,L$}
-            \State $g_W^{(l)}\gets\delta^{(l)}(\mathbf h^{(l-1)})^T$; $g_b^{(l)}\gets\delta^{(l)}$
+
+        \State \textbf{Actualización de parámetros} (Descenso del gradiente):
+        \For{each layer $l = 1, \dots, L$}
+        \State $W^{[l]} = W^{[l]} - \eta \cdot \frac{\partial J}{\partial W^{[l]}}$
+        \State $b^{[l]} = b^{[l]} - \eta \cdot \frac{\partial J}{\partial b^{[l]}}$
         \EndFor
-        \For{$l=1,\ldots,L$}
-            \State $\mathbf W^{(l)}\gets\mathbf W^{(l)}-\eta g_W^{(l)}$
-            \State $\mathbf b^{(l)}\gets\mathbf b^{(l)}-\eta g_b^{(l)}$
+
         \EndFor
-    \EndFor
-\EndFor
-\end{algorithmic}
+        \EndFor
+
+    \end{algorithmic}
 \end{algorithm}
 
 Estos mecanismos de entrenamiento se aplican también a las transformaciones aprendibles de las arquitecturas posteriores. Lo que cambia entre modelos es, entre otros aspectos, la forma de compartir parámetros y combinar los datos. La convolución permite introducir estas ideas sobre una cuadrícula antes de considerar vecindarios en gráficas.
@@ -807,7 +849,7 @@ Finalmente, para el uso particular del procesamiento de imágenes en dos dimensi
 \end{observation}
 
 \begin{proof}
-La sumabilidad absoluta permite efectuar el cambio de índices $u=i-m$, $v=j-n$. Para cada $(i,j)\in\mathbb Z^2$,
+La suma absoluta permite efectuar el cambio de índices $u=i-m$, $v=j-n$. Para cada $(i,j)\in\mathbb Z^2$,
 \[
 (\mathbf I\ast\mathbf K)(i,j)
 =\sum_{u,v\in\mathbb Z}\mathbf I(i-u,j-v)\mathbf K(u,v)
@@ -1147,26 +1189,38 @@ $};
 \label{fig:conv-featuremap-stride-padding}
 \end{figure}
 
-
-
 \subsection{Arquitectura de una CNN}
 A continuación, presentamos la definición formal de la arquitectura de una red neuronal convolucional (CNN).
 
-\begin{definition}[Arquitectura básica de una CNN]
+\begin{definition}[Arquitectura de una red neuronal convolucional (CNN)]
 \label{def:arquitectura-cnn}
-Una arquitectura convolucional básica para clasificación se expresa como
-\[
-f=\mathbf g\circ\operatorname{vec}\circ\mathbf P\circ\mathbf C,
-\]
-donde $\mathbf C$ produce mapas de características, $\mathbf P$ agrega valores mediante pooling, $\operatorname{vec}$ aplana el tensor resultante y $\mathbf g$ es un clasificador sobre vectores.
 
-Para una entrada $\mathbf X\in\mathbb R^{m\times n\times d}$, con $d$ canales, un bloque sin padding y con paso uno puede escribirse como
-\[
-\mathbf C(\mathbf X)(i,j,r)
-=\sigma\!\left(\sum_{c=1}^{d}\sum_{u=1}^{h}\sum_{v=1}^{w}
-\mathbf X(i+u-1,j+v-1,c)\mathbf K(u,v,c,r)+b_r\right).
-\]
-Aquí $r$ identifica un filtro de salida. El pooling se aplica a cada canal según las Definiciones~\ref{def:max-pooling} o~\ref{def:average-pooling}. Después del aplanamiento, $\mathbf g$ combina capas densas y una función de salida adecuada a la clasificación. El pooling puede omitirse tomando $\mathbf P$ como la identidad. Pueden apilarse varios bloques convolucionales; esta composición no pretende describir todas las arquitecturas CNN.
+    Sea $f: \mathbb{R}^{m \times n \times d} \longrightarrow \mathbb{R}^k$ una función que representa el modelo completo de una red neuronal convolucional.
+    La arquitectura de una CNN se define como la composición de tres funciones principales:
+    \[
+        \mathbf{y} = (\mathbf{g} \circ \mathbf{P} \circ \mathbf{C})(\mathbf{X}),
+    \]
+    donde $\mathbf{C}$ denota la capa convolucional, $\mathbf{P}$ la capa de pooling y $\mathbf{g}$ la capa completamente conectada, definidas como sigue.
+
+    La \textbf{capa convolucional} se define por
+    \[
+        \mathbf{C}(\mathbf{X}) = (\mathbf{K} \ast \mathbf{X}) + \mathbf{b},
+    \]
+    donde $\mathbf{K}$ representa el conjunto de filtros convolucionales y $\mathbf{b}$ el sesgo asociado.
+
+    La \textbf{capa de pooling}, en este caso correspondiente al \textit{max pooling}, está dada por
+    \[
+        \mathbf{P}(\mathbf{C}(\mathbf{X}))(i,j,c) =
+        \max_{0 \leq u < h ,\, 0 \leq v < w}
+        \mathbf{C}(\mathbf{X})(i \cdot s + u,\, j \cdot s + v,\, c),
+    \]
+    donde $(h,w)$ son las dimensiones de la ventana y $s$ el desplazamiento o \textit{stride}.
+
+    Finalmente, la \textbf{capa completamente conectada} se expresa como
+    \[
+        \mathbf{y} = \mathbf{g}(\mathbf{z}) = \sigma(\mathbf{W}\mathbf{z} + \mathbf{b}),
+    \]
+    donde $\mathbf{z}$ es la versión aplanada de $\mathbf{P}(\mathbf{C}(\mathbf{X}))$, $\mathbf{W}$ la matriz de pesos y $\sigma$ una función de activación no lineal.
 \end{definition}
 
 En clasificación con $k$ clases, una opción para convertir las puntuaciones $a\in\mathbb R^k$ en probabilidades es la función vectorial

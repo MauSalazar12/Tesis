@@ -1,6 +1,6 @@
 \chapter{Construcción de algoritmo de muestreo}\label{cap:muestreo}
 
-El Capítulo~\ref{cap:graficasysuperficies} estableció los fundamentos para representar superficies mediante complejos simpliciales, mientras que el Capítulo~\ref{cap:redes} introdujo el uso de las relaciones de adyacencia en modelos neuronales sobre gráficas. A partir de la Definición~\ref{def:complejo-simplicial} y del mecanismo de propagación de mensajes de la Definición~\ref{def:propagacion-mensajes}, este capítulo desarrolla la metodología implementada para reducir el número de nodos de la representación computacional de una superficie triangulada.
+El capítulo~\ref{cap:graficasysuperficies} estableció los fundamentos para representar superficies mediante complejos simpliciales, mientras que el capítulo~\ref{cap:redes} introdujo el uso de las relaciones de adyacencia en modelos neuronales sobre gráficas. A partir de la definición~\ref{def:complejo-simplicial} y del mecanismo de propagación de mensajes de la definición~\ref{def:propagacion-mensajes}, este capítulo desarrolla la metodología implementada para reducir el número de nodos de la representación computacional de una superficie triangulada.
 
 La elección de la representación de entrada forma parte del estudio de modelos de aprendizaje profundo sobre datos geométricos \cite{Goodfellow-et-al-2016,bronstein2021geometric}. En esta tesis, EuLearn \cite{2025eulearn} proporciona el contexto de datos y clasificación de superficies al que se aplica el procedimiento. El muestreo transforma la representación de cada superficie antes de su procesamiento por los modelos; no constituye el entrenamiento de la red ni la selección de observaciones del conjunto de entrenamiento de la Definición~\ref{def:conjunto-entrenamiento}. La descripción del método implementado se distingue de los resultados reportados por los autores de EuLearn y de los experimentos de esta tesis, que se presentan en el Capítulo~\ref{cap:resultados}.
 
@@ -39,23 +39,46 @@ Una malla finita tiene realización geométrica compacta, en el sentido de la De
 \end{figure}
 
 \section{Transformación de superficie a gráfica}
+A partir del complejo simplicial $K$, se considera su $1$-esqueleto, el cual determina una gráfica $G=(V,E)$ en el sentido de la Definición~\ref{def:grafica-simple}. Esta construcción conserva los vértices y las aristas de la malla original, de modo que las relaciones de adyacencia entre los vértices permanecen inalteradas. Sin embargo, las caras $F$ dejan de formar parte explícita de la representación. Por lo tanto, esta transformación modifica la manera de representar la superficie, sin reducir aún el número de vértices.
 
-A partir de $K$, se considera su $1$-esqueleto $G=(V,E)$, conforme a la Definición~\ref{def:grafica-simple}. Se mantienen los mismos vértices y aristas y se omite $F$ en la entrada del algoritmo. Este paso conserva la adyacencia entre los vértices originales, pero deja de registrar explícitamente las caras; todavía no reduce el número de nodos.
-
-A cada vértice $v\in V$ se le asocia una aplicación de posición
+Si bien la gráfica $G$ describe las relaciones de adyacencia entre los vértices, por sí sola no proporciona información acerca de su disposición espacial. Para incorporar esta información geométrica, se define la aplicación de posición
 \[
-\operatorname{pos}(v)=(x_v,y_v,z_v)\in\mathbb{R}^3.
+\operatorname{pos}:V\longrightarrow\mathbb{R}^{3},
+\qquad
+\operatorname{pos}(v)=(x_v,y_v,z_v),
 \]
-Las filas del arreglo $x\in\mathbb{R}^{\nu_G\times3}$ contienen estas coordenadas, donde $\nu_G$ es el orden de la gráfica según la Definición~\ref{def:orden-tamano-adyacencia}. Junto con la matriz de adyacencia $A$ de la Definición~\ref{def:matriz-adyacencia}, determinan la entrada computacional del método. Se supone que la fila de coordenadas y la fila y columna de adyacencias con el mismo índice corresponden al mismo nodo.
+que asigna a cada vértice sus coordenadas en el espacio tridimensional.
 
-En la arquitectura de la Definición~\ref{def:arquitectura-gnn}, las coordenadas pueden utilizarse como características iniciales, mientras que $A$ determina las conexiones para la propagación de mensajes. Estas posiciones geométricas no deben confundirse con la matriz de encajes aprendidos de la Definición~\ref{def:matriz-encajes}. La Figura~\ref{fig:superficie_grafica} muestra conjuntamente la posición de los nodos y su adyacencia; si se omiten las aristas, queda únicamente la nube de puntos.
+A partir de esta aplicación y de un ordenamiento de los vértices,
+las coordenadas se organizan en una matriz
+$x\in\mathbb{R}^{\nu_G\times 3}$, donde $\nu_G=|V|$ es el orden
+de la gráfica, conforme a la
+Definición~\ref{def:orden-tamano-adyacencia}.
+Por otra parte, las relaciones de adyacencia se expresan mediante
+la matriz $A$, introducida en la
+Definición~\ref{def:matriz-adyacencia}.
+De esta manera, el par $(x,A)$ reúne tanto la información geométrica
+como la estructura combinatoria de la gráfica. Ambas matrices se
+construyen siguiendo el mismo ordenamiento de los vértices, garantizando
+la correspondencia entre sus coordenadas y sus relaciones de adyacencia.
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.62\textwidth]{img/grafica_superficie.png}
-    \caption{Representación espacial del $1$-esqueleto de la malla. Los nodos azules conservan las coordenadas de los vértices originales y los segmentos representan sus aristas; las caras no forman parte de esta representación de entrada.}
-    \label{fig:superficie_grafica}
-\end{figure}
+En el contexto de las redes neuronales gráficas, de acuerdo con la
+Definición~\ref{def:arquitectura-gnn}, la matriz $x$ puede utilizarse
+como representación inicial de los nodos, mientras que la matriz $A$
+determina las relaciones a través de las cuales se intercambia y
+agrega información. Como resultado de estas operaciones, la red
+neuronal genera nuevas representaciones vectoriales de los nodos,
+denominadas encajes, conforme a la
+Definición~\ref{def:matriz-encajes}. A diferencia de las coordenadas
+originales, estas representaciones no describen necesariamente
+posiciones espaciales, sino características que la red extrae
+durante el proceso de aprendizaje.
+
+La Figura~\ref{fig:superficie_grafica} ilustra la representación
+espacial de la gráfica obtenida, en la que los vértices conservan
+sus posiciones originales y las aristas expresan sus relaciones
+de adyacencia. Si se prescinde también de estas últimas, se obtiene
+únicamente una nube de puntos.
 
 \section{Árbol generador mínimo y recorrido auxiliar}
 
@@ -297,8 +320,10 @@ La pertenencia a la esfera no basta para probar uniformidad. En este caso, $Z$ e
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.62\textwidth]{img/muestreo.jpg}
-    \caption{Ilustración de puntos sobre la esfera unitaria. La uniformidad de las direcciones se justifica mediante su distribución, no por la apariencia de la nube de puntos.}
+    \includegraphics[width=0.50\textwidth]{img/muestreo.jpg}
+    \caption{Ilustración de puntos sobre la esfera unitaria. 
+    La uniformidad de las direcciones se justifica mediante 
+    su distribución, no por la apariencia de la nube de puntos.}
     \label{fig:muestreo_esfera}
 \end{figure}
 
