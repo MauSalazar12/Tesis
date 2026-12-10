@@ -32,21 +32,21 @@
 \contentsline {section}{\numberline {3.4}Redes gr^^c3^^a1ficas convolucionales (GCN)}{47}{section.3.4}%
 \contentsline {chapter}{\numberline {4}Construcci^^c3^^b3n de algoritmo de muestreo}{49}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Construcci^^c3^^b3n de superficies a partir de s^^c3^^admplices}{49}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Transformaci^^c3^^b3n de superficie a gr^^c3^^a1fica}{51}{section.4.2}%
-\contentsline {section}{\numberline {4.3}^^c3^^81rbol generador m^^c3^^adnimo y recorrido auxiliar}{52}{section.4.3}%
-\contentsline {section}{\numberline {4.4}Muestreo por esferas}{54}{section.4.4}%
-\contentsline {section}{\numberline {4.5}Reasignaci^^c3^^b3n de adyacencias}{58}{section.4.5}%
-\contentsline {section}{\numberline {4.6}M^^c3^^a9todo general para la reducci^^c3^^b3n de nodos}{60}{section.4.6}%
-\contentsline {section}{\numberline {4.7}An^^c3^^a1lisis de complejidad}{62}{section.4.7}%
-\contentsline {chapter}{\numberline {5}Resultados}{64}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Marco experimental}{64}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Arquitecturas utilizadas}{65}{section.5.2}%
-\contentsline {subsection}{\numberline {5.2.1}Fourier Neural Operator}{65}{subsection.5.2.1}%
-\contentsline {subsection}{\numberline {5.2.2}Dynamic Graph CNN}{66}{subsection.5.2.2}%
-\contentsline {subsection}{\numberline {5.2.3}PointNet}{67}{subsection.5.2.3}%
-\contentsline {subsection}{\numberline {5.2.4}PointNet++}{68}{subsection.5.2.4}%
-\contentsline {subsection}{\numberline {5.2.5}Variantes con reducci^^c3^^b3n estructural}{69}{subsection.5.2.5}%
-\contentsline {section}{\numberline {5.3}An^^c3^^a1lisis de resultados}{70}{section.5.3}%
-\contentsline {section}{\numberline {5.4}Conclusiones}{71}{section.5.4}%
-\contentsline {chapter}{\numberline {A}Definiciones b^^c3^^a1sicas}{73}{appendix.Alph1}%
-\contentsline {chapter}{\numberline {B}Codigo implementado en Python}{74}{appendix.Alph2}%
+\contentsline {section}{\numberline {4.2}Transformaci^^c3^^b3n de superficie a gr^^c3^^a1fica}{52}{section.4.2}%
+\contentsline {section}{\numberline {4.3}^^c3^^81rbol generador m^^c3^^adnimo y recorrido auxiliar}{53}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Muestreo por esferas}{55}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Reasignaci^^c3^^b3n de adyacencias}{59}{section.4.5}%
+\contentsline {section}{\numberline {4.6}M^^c3^^a9todo general para la reducci^^c3^^b3n de nodos}{61}{section.4.6}%
+\contentsline {section}{\numberline {4.7}An^^c3^^a1lisis de complejidad}{63}{section.4.7}%
+\contentsline {chapter}{\numberline {5}Resultados}{65}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Marco experimental}{65}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Arquitecturas utilizadas}{66}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Fourier Neural Operator}{66}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Dynamic Graph CNN}{67}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}PointNet}{68}{subsection.5.2.3}%
+\contentsline {subsection}{\numberline {5.2.4}PointNet++}{69}{subsection.5.2.4}%
+\contentsline {subsection}{\numberline {5.2.5}Variantes con reducci^^c3^^b3n estructural}{70}{subsection.5.2.5}%
+\contentsline {section}{\numberline {5.3}An^^c3^^a1lisis de resultados}{71}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Conclusiones}{72}{section.5.4}%
+\contentsline {chapter}{\numberline {A}Definiciones b^^c3^^a1sicas}{74}{appendix.Alph1}%
+\contentsline {chapter}{\numberline {B}Codigo implementado en Python}{75}{appendix.Alph2}%
