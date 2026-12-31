@@ -1,7 +1,7 @@
 \chapter{Resultados}\label{cap:resultados}
-El problema de clasificación topológica en superficies tridimensionales exige modelos capaces de distinguir entre clases que difieren en invariantes globales como el género o la característica de Euler. En este contexto, EuLearn \cite{2025eulearn} constituye un referente experimental especialmente apropiado, ya que proporciona superficies con propiedades topológicas controladas y permite evaluar si una arquitectura es capaz de capturar información global más allá de rasgos geométricos locales. Los modelos utilizados en la evaluación ---FNO, DGCNN, PointNet, PointNet++, atención y sus variantes con reducción--- forman parte del desarrollo experimental reportado en el artículo base, mientras que la contribución del presente escrito consiste en verificar si la representación reducida de la gráfica obtenida en el Capítul\ref{cap:muestreo} mejora la capacidad de clasificación de estas arquitecturas.
+El problema de clasificación topológica en superficies tridimensionales exige modelos capaces de distinguir entre clases que difieren en invariantes globales como el género o la característica de Euler. En este contexto, EuLearn \cite{2025eulearn} constituye un referente experimental especialmente apropiado, ya que proporciona superficies con propiedades topológicas controladas y permite evaluar si una arquitectura es capaz de capturar información global más allá de rasgos geométricos locales. Los modelos utilizados en la evaluación ---FNO, DGCNN, PointNet, PointNet++, atención y sus variantes con reducción--- forman parte del desarrollo experimental reportado en el artículo previamente mencionado, mientras que la contribución del presente escrito consiste en verificar si la representación reducida de la gráfica obtenida en el Capítulo \ref{cap:muestreo} optimiza el entrenamiento en estos modelos y con esto mejor la capacidad de clasificación en estas arquitecturas.
 
-La comparación se realiza en un marco experimental cuya intención no es reemplazar el trabajo original de EuLearn, sino ponerlo en relación con la estrategia de reducción estructurada propuesta en esta tesis. En consecuencia, el objetivo de este capítulo es comprobar si la reducción de nodos y la preservación de relaciones de adyacencia mejoran las métricas de clasificación sin perder información topológica relevante para distinguir superficies con distintos invariantes globales.
+La comparación se realiza en un marco experimental cuya intención no es reemplazar el trabajo original de EuLearn, sino ponerlo en relación con la estrategia de reducción estructurada propuesta en esta tesis. En consecuencia, el objetivo de este capítulo es comprobar si la reducción de nodos y la preservación de relaciones de adyacencia mejoran el renidmiento del entrenamiento en los modlos así como las métricas de clasificación sin perder información topológica relevante para distinguir superficies con distintos invariantes globales.
 
 \section{Marco experimental}
 El conjunto de datos EuLearn ofrece una prueba apropiada para la clasificación de superficies asociadas a distintas propiedades topológicas. En lugar de centrarse en reconocimiento de objetos o en formas geométricas aisladas, la base de datos está diseñada para evaluar si un modelo puede distinguir entre clases que se diferencian por características globales, como el género o la característica de Euler. En este sentido, la tarea experimental no consiste únicamente en aprender una representación geométrica de la superficie, sino en reconocer invariantes que dependen de la estructura combinatoria y de la conectividad del objeto.
@@ -9,14 +9,16 @@ El conjunto de datos EuLearn ofrece una prueba apropiada para la clasificación 
 La comparación realizada en este capítulo se fundamenta en el marco experimental desarrollado por EuLearn, pero la tesis incorpora una nueva dimensión: la evaluación de la representación reducida generada mediante el método de muestreo estructurado descrito en el capítulo anterior. De esta manera, se comparan dos escenarios: el primero, correspondiente a la entrada clásica del modelo; el segundo, en el que la superficie se representa mediante una gráfica reducida que conserva las relaciones de adyacencia más relevantes. Este diseño permite verificar si la estrategia de reducción contribuye a mejorar la capacidad de clasificación de las arquitecturas utilizadas.
 
 \section{Arquitecturas utilizadas}
-A lo largo de la evaluación de las superficies contenidas en la base de datos \cite{2025eulearn}, se utilizan diversas arquitecturas de aprendizaje profundo, cada una con características particulares que las hacen adecuadas para procesar datos tridimensionales. A continuación, se describen brevemente las principales arquitecturas empleadas, así como las variantes que incorporan la representación reducida propuesta en esta tesis.
+A lo largo de la evaluación de las superficies contenidas en la base de datos del artículo \cite{2025eulearn}, se utilizan diversas arquitecturas de aprendizaje profundo, cada una con características particulares que las hacen adecuadas para procesar datos tridimensionales. A continuación, se describen brevemente las principales arquitecturas empleadas, así como las variantes que incorporan la representación reducida propuesta en esta tesis.
 
 \subsection{Fourier Neural Operator}
 El modelo Fourier Neural Operator (FNO) es una arquitectura diseñada para aprender operadores entre espacios de funciones. En el contexto de EuLearn, esta arquitectura se utiliza sobre la representación continua de la superficie, en lugar de operar directamente sobre la nube de puntos o la malla triangular. Su idea principal consiste en transformar información geométrica en un conjunto de frecuencias mediante la transformada de Fourier, aprender qué patrones de esas frecuencias son relevantes para la clasificación y, posteriormente, transformar nuevamente la información al espacio original mediante la transformada inversa de Fourier. De esta forma, la estrategia permite capturar relaciones globales en la superficie, lo cual resulta especialmente importante para distinguir objetos con distintas propiedades topológicas.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\textwidth]{img/comparacion.png}
+    \makebox[\textwidth][c]{%
+        \includesvg[width=1.1\textwidth, inkscapelatex=false]{img/comparacion_geometrica}
+    }
     \caption{Comparación entre malla triangulada, nube de puntos y campo escalar.}
     \label{fig:comparacion}
 \end{figure}
@@ -36,11 +38,12 @@ R_\theta \cdot \mathcal{F}(v_t)
 donde $(v_t)$ es la representación de entrada en la capa $(t)$, $(W)$ es una transformación lineal local, $(\mathcal{F})$ y $(\mathcal{F}^{-1})$ denotan la transformada de Fourier y su inversa, respectivamente, $(R_\theta)$ es un tensor de pesos aprendibles en el dominio frecuencial y $(\sigma)$ es una función de activación.
 
 \subsection{Dynamic Graph CNN}
-La arquitectura Dynamic Graph CNN (DGCNN) está diseñada para procesar nubes de puntos mediante convoluciones definidas sobre gráficas dinámicas. Para cada punto, la red identifica los vecinos más cercanos, usualmente mediante $k$-nearest neighbors, y los conecta formando una gráfica. A partir de esta estructura, la red analiza la relación entre cada punto y sus vecinos para aprender características locales de la forma de la superficie. Además, estas conexiones pueden recalcularse durante las distintas capas de la red, por lo que la gráfica cambia dinámicamente conforme el modelo aprende nuevas representaciones.
+La arquitectura Dynamic Graph CNN (DGCNN) está diseñada para procesar nubes de puntos mediante convoluciones definidas sobre gráficas dinámicas. Para cada punto, la red identifica los vecinos más cercanos, normalmente mediante $k$-nearest neighbors, y los conecta formando una gráfica. A partir de esta estructura, la red analiza la relación entre cada punto y sus vecinos para aprender características locales de la forma de la superficie. Además, estas conexiones pueden recalcularse durante las distintas capas de la red, por lo que la gráfica cambia dinámicamente conforme el modelo aprende nuevas representaciones.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\textwidth]{img/DGCNN.png}
+    \includesvg[width=\textwidth, inkscapelatex=false]
+    {img/diagrama_dgcnn}
     \caption{Flujo de la operación EdgeConv en DGCNN.}
     \label{fig:DGCNN}
 \end{figure}
@@ -59,25 +62,36 @@ h_j^{(l)} - h_i^{(l)}
 donde $(h_i^{(l)})$ representa la característica del punto $(i)$ en la capa $(l)$, $(\mathcal{N}k(i))$ es el conjunto de sus $(k)$ vecinos más cercanos, $(\phi\theta)$ es una función aprendible, usualmente implementada mediante una red MLP, y la operación $(\max)$ agrega la información de los vecinos.
 
 \subsection{PointNet}
-PointNet es una arquitectura diseñada para procesar directamente nubes de puntos. Cada punto contiene normalmente coordenadas tridimensionales $(x,y,z)$, por lo que no es necesario transformar previamente el objeto en imágenes o vóxeles. Su principal propiedad es la invariancia ante permutaciones, es decir, el resultado no depende del orden en que se presenten los puntos de entrada. Esto se logra mediante el uso de operaciones simétricas, como la función $\max$, que agregan información de todos los puntos sin importar el orden en que aparecen. De este modo, PointNet puede obtener una representación global de la forma que posteriormente se utiliza para tareas de clasificación o segmentación.
+PointNet es una arquitectura diseñada para procesar directamente nubes de puntos. Cada punto contiene comúnmente coordenadas tridimensionales $(x,y,z)$, por lo que no es necesario transformar previamente el objeto en imágenes o vóxeles. Su principal propiedad es la invariancia ante permutaciones, es decir, el resultado no depende del orden en que se presenten los puntos de entrada. Esto se logra mediante el uso de operaciones simétricas, como la función $\max$, que agregan información de todos los puntos sin importar el orden en que aparecen. De este modo, PointNet puede obtener una representación global de la forma que posteriormente se utiliza para tareas de clasificación o segmentación.
 
 \begin{figure}[H]
     \centering
+
     % Primera imagen
     \begin{subfigure}[t]{0.85\textwidth}
         \centering
-        \includegraphics[width=\textwidth]{img/pointnet1.png}
+        \includesvg[width=\linewidth, inkscapelatex=false]
+        {img/diagrama_pointnet}
+        \phantomsubcaption
         \label{fig:pointnet1}
     \end{subfigure}
-    \vspace{0.1cm}
+
+    \par\vspace{0.1cm}
+
     % Segunda imagen
     \begin{subfigure}[t]{0.85\textwidth}
         \centering
-        \includegraphics[width=\textwidth]{img/pointnet2.png}
+        \includesvg[width=\linewidth, inkscapelatex=false]
+        {img/diagrama_pointnet_salida}
+        \phantomsubcaption
         \label{fig:pointnet2}
     \end{subfigure}
 
-    \caption{Flujo de la arquitectura PointNet. La primera imagen muestra la transformación de cada punto mediante una red MLP, mientras que la segunda ilustra la agregación de características mediante la operación simétrica $\max$ y la posterior clasificación mediante otra red MLP.}
+    \caption{Flujo de la arquitectura PointNet. La primera imagen muestra
+    la transformación de cada punto mediante una red MLP, mientras que
+    la segunda ilustra la agregación de características mediante la
+    operación simétrica $\max$ y la posterior clasificación mediante
+    otra red MLP.}
     \label{fig:flujo_pointnet}
 \end{figure}
 Dada una nube de puntos
@@ -106,22 +120,34 @@ PointNet++ extiende PointNet incorporando una estructura jerárquica de agrupami
 
 \begin{figure}[H]
     \centering
-    % Primera imagen
-    \begin{subfigure}[t]{0.85\textwidth}
+
+    % Primera parte: Sampling y Grouping
+    \begin{subfigure}[t]{0.95\textwidth}
         \centering
-        \includegraphics[width=\textwidth]{img/pointnetplus1.png}
-        \label{fig:pointnetplus1}
-    \end{subfigure}
-    \vspace{0.1cm}
-    % Segunda imagen
-    \begin{subfigure}[t]{0.85\textwidth}
-        \centering
-        \includegraphics[width=\textwidth]{img/pointnetplus2.png}
-        \label{fig:pointnetplus2}
+        \includesvg[width=\linewidth, inkscapelatex=false]
+        {img/diagrama_pointnetpp}
+        \phantomsubcaption
+        \label{fig:pointnetpp1}
     \end{subfigure}
 
-    \caption{Flujo de la arquitectura PointNet++.}
-    \label{fig:flujo_pointnet_plus}
+    \par\vspace{0.1cm}
+
+    % Segunda parte: PointNet local y jerarquía
+    \begin{subfigure}[t]{0.95\textwidth}
+        \centering
+        \includesvg[width=\linewidth, inkscapelatex=false]
+        {img/diagrama_pointnetpp_salida}
+        \phantomsubcaption
+        \label{fig:pointnetpp2}
+    \end{subfigure}
+
+    \caption{Flujo de la arquitectura PointNet++. La primera imagen
+    muestra la selección de puntos representativos mediante FPS y
+    la construcción de vecindades locales mediante agrupación por
+    radio. La segunda ilustra la extracción de características
+    locales mediante PointNet, su agregación jerárquica y la obtención
+    de una representación global para la clasificación del objeto.}
+    \label{fig:flujo_pointnetpp}
 \end{figure}
 
 De forma esquemática, para un punto central $(x_i)$, se considera una vecindad local
@@ -184,4 +210,4 @@ Los resultados obtenidos en este capítulo permiten concluir que la estrategia d
 
 La comparación muestra además que, si bien PointNet y PointNet++ ya representan un avance considerable respecto a arquitecturas menos especializadas, su desempeño sigue siendo inferior al de las variantes que incorporan la reducción estructural. Esto indica que la información de conectividad y la compacidad de la representación juegan un papel importante en la discriminación topológica. En otras palabras, la reducción no parece ser un simple proceso de eliminación de nodos, sino una etapa de selección estructurada que favorece la extracción de rasgos más relevantes para la clasificación.
 
-La principal aportación del capítulo es, por tanto, experimental y metodológica: la evidencia acumulada sugiere que el procedimiento de muestreo y reducción desarrollado en la tesis mejora la capacidad de los modelos para aprender propiedades globales asociadas al género y a la característica de Euler. Sin embargo, la interpretación de estos resultados debe mantenerse rigurosa: la mejora observada se entiende como una mejora empírica en la tarea de clasificación, y no como una demostración formal de conservación topológica en sentido estricto. En ese marco, el trabajo presentado confirma que la representación reducida es una herramienta útil para la clasificación topológica en el contexto establecido por EuLearn y abre una base sólida para futuras evaluaciones más amplias.
+La principal aportación del capítulo es, por tanto, experimental y metodológica: los resultados obtenidos demuestran que la incorporación del método de muestreo y reducción desarrollado en esta tesis mejora de manera notoria el rendimiento de los modelos en la clasificación de propiedades topológicas globales, como el género y la característica de Euler. Si bien estos resultados no constituyen una demostración formal de conservación topológica en sentido estricto, sí demuestran que la representación reducida favorece el aprendizaje de dichas propiedades en el contexto experimental establecido. En este sentido, el trabajo presentado confirma la efectividad del método de reducción dentro de EuLearn y establece una base para evaluar su comportamiento en otros escenarios de clasificación topológica.

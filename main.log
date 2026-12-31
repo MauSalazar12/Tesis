@@ -1,12 +1,12 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 23.4) (preloaded format=pdflatex 2025.1.13)  10 DEC 2026 09:21
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 23.4) (preloaded format=pdflatex 2025.1.13)  30 DEC 2026 21:46
 entering extended mode
- \write18 enabled.
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
  %&-line parsing enabled.
-**./main.tex
-(main.tex
+**"c:/Users/mauri/Documents/Facultad de Ciencias/Tesis/Tesis/main.tex"
+(c:/Users/mauri/Documents/Facultad de Ciencias/Tesis/Tesis/main.tex
 LaTeX2e <2021-06-01> patch level 1
-L3 programming layer <2021-08-27>
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/base\book.cls
+L3 programming layer <2021-08-27> (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/base\book.cls
 Document Class: book 2021/02/12 v1.4n Standard LaTeX document class
 (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/base\bk10.clo
 File: bk10.clo 2021/02/12 v1.4n Standard LaTeX file (size option)
@@ -23,250 +23,218 @@ File: bk10.clo 2021/02/12 v1.4n Standard LaTeX file (size option)
 \abovecaptionskip=\skip47
 \belowcaptionskip=\skip48
 \bibindent=\dimen138
+) (preambulo/preambulo.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/base\inputenc.sty
+Package: inputenc 2021/02/14 v1.3d Input encoding file
+\inpenc@prehook=\toks16
+\inpenc@posthook=\toks17
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/babel\babel.sty
+Package: babel 2021/07/22 3.63 The Babel package
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/babel\babel.def
+File: babel.def 2021/07/22 3.63 Babel common definitions
+\babel@savecnt=\count191
+\U@D=\dimen139
+\l@unhyphenated=\language79
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read2
 )
-(preambulo/preambulo.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amsmath.sty
+\bbl@dirlevel=\count192
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of babel
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/babel-spanish\spanish.ldf
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+\es@quottoks=\toks18
+\es@quotdepth=\count193
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\graphicx.sty
+Package: graphicx 2020/12/05 v1.2c Enhanced LaTeX Graphics (DPC,SPQR)
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\keyval.sty
+Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
+\KV@toks@=\toks19
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\graphics.sty
+Package: graphics 2021/03/04 v1.4d Standard LaTeX Graphics (DPC,SPQR)
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\trig.sty
+Package: trig 2016/01/03 v1.10 sin cos tan (DPC)
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2020/10/05 v1.2a Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen140
+\Gin@req@width=\dimen141
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amsmath.sty
 Package: amsmath 2021/04/20 v2.17j AMS math features
 \@mathmargin=\skip49
 
 For additional information on amsmath, use the `?' option.
 (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amstext.sty
 Package: amstext 2000/06/29 v2.01 AMS text
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amsgen.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
-\@emptytoks=\toks16
-\ex@=\dimen139
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amsbsy.sty
+\@emptytoks=\toks20
+\ex@=\dimen142
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
-\pmbraise@=\dimen140
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amsopn.sty
+\pmbraise@=\dimen143
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsmath\amsopn.sty
 Package: amsopn 2016/03/08 v2.02 operator names
 )
-\inf@bad=\count191
+\inf@bad=\count194
 LaTeX Info: Redefining \frac on input line 234.
-\uproot@=\count192
-\leftroot@=\count193
+\uproot@=\count195
+\leftroot@=\count196
 LaTeX Info: Redefining \overline on input line 399.
-\classnum@=\count194
-\DOTSCASE@=\count195
+\classnum@=\count197
+\DOTSCASE@=\count198
 LaTeX Info: Redefining \ldots on input line 496.
 LaTeX Info: Redefining \dots on input line 499.
 LaTeX Info: Redefining \cdots on input line 620.
 \Mathstrutbox@=\box50
 \strutbox@=\box51
-\big@size=\dimen141
+\big@size=\dimen144
 LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
 LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
-\macc@depth=\count196
-\c@MaxMatrixCols=\count197
+\macc@depth=\count199
+\c@MaxMatrixCols=\count266
 \dotsspace@=\muskip16
-\c@parentequation=\count198
-\dspbrk@lvl=\count199
-\tag@help=\toks17
-\row@=\count266
-\column@=\count267
-\maxfields@=\count268
-\andhelp@=\toks18
-\eqnshift@=\dimen142
-\alignsep@=\dimen143
-\tagshift@=\dimen144
-\tagwidth@=\dimen145
-\totwidth@=\dimen146
-\lineht@=\dimen147
-\@envbody=\toks19
+\c@parentequation=\count267
+\dspbrk@lvl=\count268
+\tag@help=\toks21
+\row@=\count269
+\column@=\count270
+\maxfields@=\count271
+\andhelp@=\toks22
+\eqnshift@=\dimen145
+\alignsep@=\dimen146
+\tagshift@=\dimen147
+\tagwidth@=\dimen148
+\totwidth@=\dimen149
+\lineht@=\dimen150
+\@envbody=\toks23
 \multlinegap=\skip50
 \multlinetaggap=\skip51
-\mathdisplay@stack=\toks20
+\mathdisplay@stack=\toks24
 LaTeX Info: Redefining \[ on input line 2923.
 LaTeX Info: Redefining \] on input line 2924.
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amscls\amsthm.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amscls\amsthm.sty
 Package: amsthm 2020/05/29 v2.20.6
-\thm@style=\toks21
-\thm@bodyfont=\toks22
-\thm@headfont=\toks23
-\thm@notefont=\toks24
-\thm@headpunct=\toks25
+\thm@style=\toks25
+\thm@bodyfont=\toks26
+\thm@headfont=\toks27
+\thm@notefont=\toks28
+\thm@headpunct=\toks29
 \thm@preskip=\skip52
 \thm@postskip=\skip53
 \thm@headsep=\skip54
-\dth@everypar=\toks26
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsfonts\amssymb.sty
+\dth@everypar=\toks30
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsfonts\amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsfonts\amsfonts.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsfonts\amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 \symAMSa=\mathgroup4
 \symAMSb=\mathgroup5
 LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
 LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thmtools.sty
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thmtools.sty
 Package: thmtools 2023/05/04 v0.76
-\thmt@toks=\toks27
-\c@thmt@dummyctr=\count269
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thm-patch.sty
+\thmt@toks=\toks31
+\c@thmt@dummyctr=\count272
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thm-patch.sty
 Package: thm-patch 2023/05/04 v0.76
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\parseargs.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\parseargs.sty
 Package: parseargs 2023/05/04 v0.76
-\@parsespec=\toks28
+\@parsespec=\toks32
 )) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thm-kv.sty
 Package: thm-kv 2023/05/04 v0.76
 Package thm-kv Info: Theorem names will be uppercased on input line 42.
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\keyval.sty
-Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
-\KV@toks@=\toks29
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/kvsetkeys\kvsetkeys.st
-y
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/kvsetkeys\kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
 )
 Package thm-kv Info: kvsetkeys patch (v1.16 or later) on input line 158.
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thm-autoref.s
-ty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thm-autoref.sty
 Package: thm-autoref 2023/05/04 v0.76
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\aliasctr.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\aliasctr.sty
 Package: aliasctr 2023/05/04 v0.76
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thm-listof.st
-y
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thm-listof.sty
 Package: thm-listof 2023/05/04 v0.76
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thm-restate.s
-ty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thm-restate.sty
 Package: thm-restate 2023/05/04 v0.76
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thm-amsthm.st
-y
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/thmtools\thm-amsthm.sty
 Package: thm-amsthm 2023/05/04 v0.76
-\thmt@style@headstyle=\toks30
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\graphicx.sty
-Package: graphicx 2020/12/05 v1.2c Enhanced LaTeX Graphics (DPC,SPQR)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\graphics.sty
-Package: graphics 2021/03/04 v1.4d Standard LaTeX Graphics (DPC,SPQR)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\trig.sty
-Package: trig 2016/01/03 v1.10 sin cos tan (DPC)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics-cfg\graphics.
-cfg
-File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
-)
-Package graphics Info: Driver file: pdftex.def on input line 107.
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics-def\pdftex.de
-f
-File: pdftex.def 2020/10/05 v1.2a Graphics/color driver for pdftex
-))
-\Gin@req@height=\dimen148
-\Gin@req@width=\dimen149
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/setspace\setspace.sty
+\thmt@style@headstyle=\toks33
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/setspace\setspace.sty
 Package: setspace 2022/12/04 v6.7b set line spacing
-) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/geometry\geometry.st
-y
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/geometry\geometry.sty
 Package: geometry 2020/01/02 v5.9 Page Geometry
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/iftex\ifvtex.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/iftex\iftex.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/iftex\iftex.sty
 Package: iftex 2020/03/06 v1.0d TeX engine tests
 ))
-\Gm@cnth=\count270
-\Gm@cntv=\count271
-\c@Gm@tempcnt=\count272
-\Gm@bindingoffset=\dimen150
-\Gm@wd@mp=\dimen151
-\Gm@odd@mp=\dimen152
-\Gm@even@mp=\dimen153
-\Gm@layoutwidth=\dimen154
-\Gm@layoutheight=\dimen155
-\Gm@layouthoffset=\dimen156
-\Gm@layoutvoffset=\dimen157
-\Gm@dimlist=\toks31
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/geometry\geometry.cfg)
-) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/float\float.sty
+\Gm@cnth=\count273
+\Gm@cntv=\count274
+\c@Gm@tempcnt=\count275
+\Gm@bindingoffset=\dimen151
+\Gm@wd@mp=\dimen152
+\Gm@odd@mp=\dimen153
+\Gm@even@mp=\dimen154
+\Gm@layoutwidth=\dimen155
+\Gm@layoutheight=\dimen156
+\Gm@layouthoffset=\dimen157
+\Gm@layoutvoffset=\dimen158
+\Gm@dimlist=\toks34
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/geometry\geometry.cfg)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/float\float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count273
-\float@exts=\toks32
+\c@float@type=\count276
+\float@exts=\toks35
 \float@box=\box52
-\@float@everytoks=\toks33
+\@float@everytoks=\toks36
 \@floatcapt=\box53
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\hyperref.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2021-06-07 v7.00m Hypertext links for LaTeX
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/ltxcmds\ltxcmds.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/ltxcmds\ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pdftexcmds\pdftexcmd
-s.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
-)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/infwarerr\infwarerr.
-sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/infwarerr\infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode found.
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/kvdefinekeys\kvdefin
-ekeys.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/kvdefinekeys\kvdefinekeys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pdfescape\pdfescape.
-sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pdfescape\pdfescape.sty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/hycolor\hycolor.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/letltxmacro\letltxmacr
-o.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/letltxmacro\letltxmacro.sty
 Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/auxhook\auxhook.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/auxhook\auxhook.sty
 Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/kvoptions\kvoptions.st
-y
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/kvoptions\kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 )
-\@linkdim=\dimen158
-\Hy@linkcounter=\count274
-\Hy@pagecounter=\count275
+\@linkdim=\dimen159
+\Hy@linkcounter=\count277
+\Hy@pagecounter=\count278
  (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\pd1enc.def
 File: pd1enc.def 2021-06-07 v7.00m Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\hyperref-lang
-patches.def
-File: hyperref-langpatches.def 2021-06-07 v7.00m Hyperref: patches for babel la
-nguages
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/intcalc\intcalc.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\hyperref-langpatches.def
+File: hyperref-langpatches.def 2021-06-07 v7.00m Hyperref: patches for babel languages
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/intcalc\intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/etexcmds\etexcmds.st
-y
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/etexcmds\etexcmds.sty
 Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
 )
-\Hy@SavedSpaceFactor=\count276
+\Hy@SavedSpaceFactor=\count279
  (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\puenc.def
 File: puenc.def 2021-06-07 v7.00m Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
@@ -279,25 +247,21 @@ Package hyperref Info: Plain pages OFF on input line 4207.
 Package hyperref Info: Backreferencing OFF on input line 4212.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4445.
-\c@Hy@tempcnt=\count277
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/url\url.sty
+\c@Hy@tempcnt=\count280
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/url\url.sty
 \Urlmuskip=\muskip17
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4804.
-\XeTeXLinkMargin=\dimen159
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/bitset\bitset.sty
+\XeTeXLinkMargin=\dimen160
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/bigintcalc\bigintcal
-c.sty
-Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
-)
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
 ))
-\Fld@menulength=\count278
-\Field@Width=\dimen160
-\Fld@charsize=\dimen161
+\Fld@menulength=\count281
+\Field@Width=\dimen161
+\Fld@charsize=\dimen162
 Package hyperref Info: Hyper figures OFF on input line 6076.
 Package hyperref Info: Link nesting OFF on input line 6081.
 Package hyperref Info: Hyper index ON on input line 6084.
@@ -307,83 +271,41 @@ Package hyperref Info: Link coloring with OCG OFF on input line 6101.
 Package hyperref Info: PDF/A mode OFF on input line 6106.
 LaTeX Info: Redefining \ref on input line 6146.
 LaTeX Info: Redefining \pageref on input line 6150.
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/base\atbegshi-ltx.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/base\atbegshi-ltx.sty
 Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
 package with kernel methods
 )
-\Hy@abspage=\count279
-\c@Item=\count280
-\c@Hfootnote=\count281
+\Hy@abspage=\count282
+\c@Item=\count283
+\c@Hfootnote=\count284
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
  (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\hpdftex.def
 File: hpdftex.def 2021-06-07 v7.00m Hyperref driver for pdfTeX
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/base\atveryend-ltx.sty
-Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atvery packag
-e
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/base\atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atvery package
 with kernel methods
 )
-\Fld@listcount=\count282
-\c@bookmark@seq@number=\count283
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/rerunfilecheck\rerunfi
-lecheck.sty
+\Fld@listcount=\count285
+\c@bookmark@seq@number=\count286
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/rerunfilecheck\rerunfilecheck.sty
 Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/uniquecounter\unique
-counter.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/uniquecounter\uniquecounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
-Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
-85.
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 285.
 )
 \Hy@SectionHShift=\skip55
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/base\inputenc.sty
-Package: inputenc 2021/02/14 v1.3d Input encoding file
-\inpenc@prehook=\toks34
-\inpenc@posthook=\toks35
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/babel\babel.sty
-Package: babel 2021/07/22 3.63 The Babel package
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/babel\babel.def
-File: babel.def 2021/07/22 3.63 Babel common definitions
-\babel@savecnt=\count284
-\U@D=\dimen162
-\l@unhyphenated=\language79
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/babel\txtbabel.def)
-\bbl@readstream=\read2
-)
-\bbl@dirlevel=\count285
-*************************************
-* Local config file bblopts.cfg used
-*
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/arabi\bblopts.cfg
-File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
- babel
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/babel-spanish\spanish.
-ldf
-Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
-\es@quottoks=\toks36
-\es@quotdepth=\count286
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/framed\framed.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/framed\framed.sty
 Package: framed 2011/10/22 v 0.96: framed or shaded text with page breaks
 \OuterFrameSep=\skip56
 \fb@frw=\dimen163
 \fb@frh=\dimen164
 \FrameRule=\dimen165
 \FrameSep=\dimen166
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/xcolor\xcolor.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2016/05/11 v2.12 LaTeX color extensions (UK)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics-cfg\color.cfg
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: pdftex.def on input line 225.
@@ -396,57 +318,29 @@ Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1368.
 Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1369.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1370.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1371.
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\dvipsnam.def
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/graphics\dvipsnam.def
 File: dvipsnam.def 2016/06/17 v3.0m Driver-dependent file (DPC,SPQR)
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/jknappen\mathrsfs.sty
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/jknappen\mathrsfs.sty
 Package: mathrsfs 1996/01/01 Math RSFS package v1.0 (jk)
 \symrsfs=\mathgroup6
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/tcolorbox\tcolorbox.st
-y
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/tcolorbox\tcolorbox.sty
 Package: tcolorbox 2021/06/14 version 4.51 text color boxes
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/basiclayer\pgf.sty
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/utilities\pgfrcs.s
-ty
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfuti
-l-common.tex
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/basiclayer\pgf.sty (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/utilities\pgfrcs.sty (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfutil-common.tex
 \pgfutil@everybye=\toks37
 \pgfutil@tempdima=\dimen167
 \pgfutil@tempdimb=\dimen168
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfuti
-l-common-lists.tex))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfuti
-l-latex.def
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfutil-common-lists.tex)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfutil-latex.def
 \pgfutil@abb=\box54
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfrcs
-.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf\pgf.revision.tex
-)
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfrcs.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf\pgf.revision.tex)
 Package: pgfrcs 2021/05/15 v3.1.9a (3.1.9a)
 ))
 Package: pgf 2021/05/15 v3.1.9a (3.1.9a)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/basiclayer\pgfcore
-.sty
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/systemlayer\pgfsys
-.sty
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/systemlayer\pgfs
-ys.code.tex
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/basiclayer\pgfcore.sty (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/systemlayer\pgfsys.sty (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/systemlayer\pgfsys.code.tex
 Package: pgfsys 2021/05/15 v3.1.9a (3.1.9a)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfkey
-s.code.tex
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfkeys.code.tex
 \pgfkeys@pathtoks=\toks38
 \pgfkeys@temptoks=\toks39
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfkey
-sfiltered.code.tex
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfkeysfiltered.code.tex
 \pgfkeys@tmptoks=\toks40
 ))
 \pgf@x=\dimen169
@@ -469,76 +363,32 @@ sfiltered.code.tex
 \t@pgf@tokb=\toks42
 \t@pgf@tokc=\toks43
 \pgf@sys@id@count=\count291
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/systemlayer\pgf.
-cfg
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/systemlayer\pgf.cfg
 File: pgf.cfg 2021/05/15 v3.1.9a (3.1.9a)
 )
 Driver file for pgf: pgfsys-pdftex.def
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/systemlayer\pgfs
-ys-pdftex.def
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/systemlayer\pgfsys-pdftex.def
 File: pgfsys-pdftex.def 2021/05/15 v3.1.9a (3.1.9a)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/systemlayer\pgfs
-ys-common-pdf.def
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/systemlayer\pgfsys-common-pdf.def
 File: pgfsys-common-pdf.def 2021/05/15 v3.1.9a (3.1.9a)
-)))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/systemlayer\pgfs
-yssoftpath.code.tex
+))) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgfsyssoftpath@smallbuffer@items=\count292
 \pgfsyssoftpath@bigbuffer@items=\count293
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/systemlayer\pgfs
-ysprotocol.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
 File: pgfsysprotocol.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-re.code.tex
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcore.code.tex
 Package: pgfcore 2021/05/15 v3.1.9a (3.1.9a)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmath.cod
-e.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathcalc
-.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathutil
-.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathpars
-er.code.tex
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmath.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathcalc.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathutil.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathparser.code.tex
 \pgfmath@dimen=\dimen179
 \pgfmath@count=\count294
 \pgfmath@box=\box55
 \pgfmath@toks=\toks44
 \pgfmath@stack@operand=\toks45
 \pgfmath@stack@operation=\toks46
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunc
-tions.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunc
-tions.basic.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunc
-tions.trigonometric.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunc
-tions.random.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunc
-tions.comparison.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunc
-tions.base.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunc
-tions.round.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunc
-tions.misc.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunc
-tions.integerarithmetics.code.tex)))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfloa
-t.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunctions.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunctions.trigonometric.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunctions.random.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunctions.comparison.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunctions.base.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunctions.round.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfunctions.integerarithmetics.code.tex))) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmathfloat.code.tex
 \c@pgfmathroundto@lastzeros=\count295
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfint.code
-.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-repoints.code.tex
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfint.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
 File: pgfcorepoints.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgf@picminx=\dimen180
 \pgf@picmaxx=\dimen181
@@ -554,121 +404,76 @@ File: pgfcorepoints.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgf@yy=\dimen191
 \pgf@zx=\dimen192
 \pgf@zy=\dimen193
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-repathconstruct.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcorepathconstruct.code.tex
 File: pgfcorepathconstruct.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgf@path@lastx=\dimen194
 \pgf@path@lasty=\dimen195
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-repathusage.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcorepathusage.code.tex
 File: pgfcorepathusage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgf@shorten@end@additional=\dimen196
 \pgf@shorten@start@additional=\dimen197
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-rescopes.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
 File: pgfcorescopes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgfpic=\box56
 \pgf@hbox=\box57
 \pgf@layerbox@main=\box58
 \pgf@picture@serial@count=\count296
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-regraphicstate.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgflinewidth=\dimen198
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-retransformations.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcoretransformations.code.tex
 File: pgfcoretransformations.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgf@pt@x=\dimen199
 \pgf@pt@y=\dimen256
 \pgf@pt@temp=\dimen257
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-requick.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcorequick.code.tex
 File: pgfcorequick.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-reobjects.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcoreobjects.code.tex
 File: pgfcoreobjects.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-repathprocessing.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcorepathprocessing.code.tex
 File: pgfcorepathprocessing.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-rearrows.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcorearrows.code.tex
 File: pgfcorearrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgfarrowsep=\dimen258
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-reshade.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
 File: pgfcoreshade.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgf@max=\dimen259
 \pgf@sys@shading@range@num=\count297
 \pgf@shadingcount=\count298
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-reimage.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
 File: pgfcoreimage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-reexternal.code.tex
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
 File: pgfcoreexternal.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgfexternal@startupbox=\box59
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-relayers.code.tex
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
 File: pgfcorelayers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-retransparency.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcoretransparency.code.tex
 File: pgfcoretransparency.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-repatterns.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcorepatterns.code.tex
 File: pgfcorepatterns.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfco
-rerdf.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/basiclayer\pgfcorerdf.code.tex
 File: pgfcorerdf.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/modules\pgfmodul
-eshapes.code.tex
+))) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
 File: pgfmoduleshapes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgfnodeparttextbox=\box60
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/modules\pgfmodul
-eplot.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/modules\pgfmoduleplot.code.tex
 File: pgfmoduleplot.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/compatibility\pgfc
-omp-version-0-65.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
 Package: pgfcomp-version-0-65 2021/05/15 v3.1.9a (3.1.9a)
 \pgf@nodesepstart=\dimen260
 \pgf@nodesepend=\dimen261
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/compatibility\pgfc
-omp-version-1-18.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/compatibility\pgfcomp-version-1-18.sty
 Package: pgfcomp-version-1-18 2021/05/15 v3.1.9a (3.1.9a)
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/tools\verbatim.sty
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/tools\verbatim.sty
 Package: verbatim 2020-07-07 v1.5u LaTeX2e package for verbatim enhancements
 \every@verbatim=\toks47
 \verbatim@line=\toks48
 \verbatim@in@stream=\read4
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/environ\environ.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/environ\environ.sty
 Package: environ 2014/05/04 v0.3 A new way to define environments
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/trimspaces\trimspaces.
-sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/trimspaces\trimspaces.sty
 Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/etoolbox\etoolbox.sty
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/etoolbox\etoolbox.sty
 Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count299
 )
@@ -683,35 +488,17 @@ Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
 \tcb@temp=\box66
 \tcb@temp=\box67
 \tcb@temp=\box68
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/frontendlayer\tikz
-.sty
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/utilities\pgffor.s
-ty
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/utilities\pgfkeys.
-sty
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfkey
-s.code.tex))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/math\pgfmath.sty
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmath.cod
-e.tex))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgffor
-.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/frontendlayer\tikz.sty (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/utilities\pgffor.sty (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/utilities\pgfkeys.sty
+(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgfkeys.code.tex)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/math\pgfmath.sty (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmath.code.tex)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/utilities\pgffor.code.tex
 Package: pgffor 2021/05/15 v3.1.9a (3.1.9a)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmath.cod
-e.tex)
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/math\pgfmath.code.tex)
 \pgffor@iter=\dimen262
 \pgffor@skip=\dimen263
 \pgffor@stack=\toks49
 \pgffor@toks=\toks50
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz\tikz.code.tex
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
 Package: tikz 2021/05/15 v3.1.9a (3.1.9a)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries\pgflib
-raryplothandlers.code.tex
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries\pgflibraryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgf@plot@mark@count=\count303
 \pgfplotmarksize=\dimen264
@@ -732,109 +519,98 @@ File: pgflibraryplothandlers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \tikznumberofchildren=\count305
 \tikznumberofcurrentchild=\count306
 \tikz@fig@count=\count307
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/modules\pgfmodul
-ematrix.code.tex
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/modules\pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgfmatrixcurrentrow=\count308
 \pgfmatrixcurrentcolumn=\count309
 \pgf@matrix@numberofcolumns=\count310
 )
 \tikz@expandcount=\count311
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzlibrarytopaths.code.tex
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/tikz-3dplot\tikz-3dplo
-t.sty (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/base\ifthen.sty
+))) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/tikz-3dplot\tikz-3dplot.sty (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/base\ifthen.sty
 Package: ifthen 2020/11/24 v1.1c Standard LaTeX ifthen package (DPC)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzlibrarycalc.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarycalc.code.tex
 File: tikzlibrarycalc.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzlibrary3d.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrary3d.code.tex
 File: tikzlibrary3d.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzlibraryarrows.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryarrows.code.tex
 File: tikzlibraryarrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries\pgflib
-raryarrows.code.tex
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries\pgflibraryarrows.code.tex
 File: pgflibraryarrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \arrowsize=\dimen273
-)))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzlibrarypositioning.code.tex
-File: tikzlibrarypositioning.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzlibraryfit.code.tex
-File: tikzlibraryfit.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzlibrarymatrix.code.tex
-File: tikzlibrarymatrix.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzlibraryshapes.multipart.code.tex
-File: tikzlibraryshapes.multipart.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+))) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/svg\svg.sty
+Package: svg 2020/11/26 v2.02k (include SVG pictures)
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/koma-script\scrbase.sty
 
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries/shapes
-\pgflibraryshapes.multipart.code.tex
+LaTeX Warning: You have requested release `2022/06/01' of LaTeX,
+               but only release `2021-06-01' is available.
+
+Package: scrbase 2026/10/19 v3.49.3 KOMA-Script package (KOMA-Script-independent basics and keyval usage)
+(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/koma-script\scrlfile.sty
+Package: scrlfile 2026/10/19 v3.49.3 KOMA-Script package (file load hooks)
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/koma-script\scrlfile-hook-3.34.sty
+Package: scrlfile-hook-3.34 2026/10/19 v3.49.3 KOMA-Script package (using LaTeX hooks)
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/koma-script\scrlogo.sty
+Package: scrlogo 2026/10/19 v3.49.3 KOMA-Script package (logo)
+)))
+Applying: [2021/05/01] Usage of raw or classic option list on input line 235.
+Already applied: [0000/00/00] Usage of raw or classic option list on input line 351.
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/tools\shellesc.sty
+Package: shellesc 2019/11/08 v1.0c unified shell escape interface for LaTeX
+Package shellesc Info: Restricted shell escape enabled on input line 77.
+)
+\c@svg@param@lastpage=\count312
+\svg@box=\box73
+\c@svg@param@currpage=\count313
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryfit.code.tex
+File: tikzlibraryfit.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarymatrix.code.tex
+File: tikzlibrarymatrix.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.multipart.code.tex
+File: tikzlibraryshapes.multipart.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries/shapes\pgflibraryshapes.multipart.code.tex
 File: pgflibraryshapes.multipart.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfnodepartlowerbox=\box73
-\pgfnodeparttwobox=\box74
-\pgfnodepartthreebox=\box75
-\pgfnodepartfourbox=\box76
-\pgfnodeparttwentybox=\box77
-\pgfnodepartnineteenbox=\box78
-\pgfnodeparteighteenbox=\box79
-\pgfnodepartseventeenbox=\box80
-\pgfnodepartsixteenbox=\box81
-\pgfnodepartfifteenbox=\box82
-\pgfnodepartfourteenbox=\box83
-\pgfnodepartthirteenbox=\box84
-\pgfnodeparttwelvebox=\box85
-\pgfnodepartelevenbox=\box86
-\pgfnodeparttenbox=\box87
-\pgfnodepartninebox=\box88
-\pgfnodeparteightbox=\box89
-\pgfnodepartsevenbox=\box90
-\pgfnodepartsixbox=\box91
-\pgfnodepartfivebox=\box92
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries\pgflib
-raryarrows.meta.code.tex
+\pgfnodepartlowerbox=\box74
+\pgfnodeparttwobox=\box75
+\pgfnodepartthreebox=\box76
+\pgfnodepartfourbox=\box77
+\pgfnodeparttwentybox=\box78
+\pgfnodepartnineteenbox=\box79
+\pgfnodeparteighteenbox=\box80
+\pgfnodepartseventeenbox=\box81
+\pgfnodepartsixteenbox=\box82
+\pgfnodepartfifteenbox=\box83
+\pgfnodepartfourteenbox=\box84
+\pgfnodepartthirteenbox=\box85
+\pgfnodeparttwelvebox=\box86
+\pgfnodepartelevenbox=\box87
+\pgfnodeparttenbox=\box88
+\pgfnodepartninebox=\box89
+\pgfnodeparteightbox=\box90
+\pgfnodepartsevenbox=\box91
+\pgfnodepartsixbox=\box92
+\pgfnodepartfivebox=\box93
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries\pgflibraryarrows.meta.code.tex
 File: pgflibraryarrows.meta.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 \pgfarrowinset=\dimen274
 \pgfarrowlength=\dimen275
 \pgfarrowwidth=\dimen276
 \pgfarrowlinewidth=\dimen277
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzlibrarydecorations.pathreplacing.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzlibrarydecorations.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/modules\pgfmodul
-edecorations.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.pathreplacing.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/modules\pgfmoduledecorations.code.tex
 \pgfdecoratedcompleteddistance=\dimen278
 \pgfdecoratedremainingdistance=\dimen279
 \pgfdecoratedinputsegmentcompleteddistance=\dimen280
 \pgfdecoratedinputsegmentremainingdistance=\dimen281
 \pgf@decorate@distancetomove=\dimen282
-\pgf@decorate@repeatstate=\count312
+\pgf@decorate@repeatstate=\count314
 \pgfdecorationsegmentamplitude=\dimen283
 \pgfdecorationsegmentlength=\dimen284
 )
-\tikz@lib@dec@box=\box93
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries/decora
-tions\pgflibrarydecorations.pathreplacing.code.tex))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/ragged2e\ragged2e.sty
+\tikz@lib@dec@box=\box94
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries/decorations\pgflibrarydecorations.pathreplacing.code.tex)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/ragged2e\ragged2e.sty
 Package: ragged2e 2021/02/05 v3.0 ragged2e Package
 \CenteringLeftskip=\skip57
 \RaggedLeftLeftskip=\skip58
@@ -850,158 +626,75 @@ Package: ragged2e 2021/02/05 v3.0 ragged2e Package
 \RaggedLeftParindent=\skip68
 \RaggedRightParindent=\skip69
 \JustifyingParindent=\skip70
-) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgfplots\pgfplots.st
-y
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplots.re
-vision.tex)
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgfplots\pgfplots.sty (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplots.revision.tex)
 Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplots.co
-de.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotscor
-e.code.tex
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplots.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotscore.code.tex
 \t@pgfplots@toka=\toks51
 \t@pgfplots@tokb=\toks52
 \t@pgfplots@tokc=\toks53
 \pgfplots@tmpa=\dimen285
-\c@pgfplots@coordindex=\count313
-\c@pgfplots@scanlineindex=\count314
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/sys\pgfplot
-ssysgeneric.code.tex))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/libs\pgfplo
-tslibrary.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/oldpgfcompa
-tib\pgfplotsoldpgfsupp_loader.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries\pgflib
-raryfpu.code.tex))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/util\pgfplo
-tsutil.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/liststructu
-re\pgfplotsliststructure.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/liststructu
-re\pgfplotsliststructureext.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/liststructu
-re\pgfplotsarray.code.tex
-\c@pgfplotsarray@tmp=\count315
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/liststructu
-re\pgfplotsmatrix.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/numtable\pg
-fplotstableshared.code.tex
-\c@pgfplotstable@counta=\count316
+\c@pgfplots@coordindex=\count315
+\c@pgfplots@scanlineindex=\count316
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/sys\pgfplotssysgeneric.code.tex)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/libs\pgfplotslibrary.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/oldpgfcompatib\pgfplotsoldpgfsupp_loader.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries\pgflibraryfpu.code.tex)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/util\pgfplotsutil.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/liststructure\pgfplotsliststructure.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/liststructure\pgfplotsliststructureext.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/liststructure\pgfplotsarray.code.tex
+\c@pgfplotsarray@tmp=\count317
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/liststructure\pgfplotsmatrix.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/numtable\pgfplotstableshared.code.tex
+\c@pgfplotstable@counta=\count318
 \t@pgfplotstable@a=\toks54
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/liststructu
-re\pgfplotsdeque.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/util\pgfplo
-tsbinary.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/util\pgfplo
-tsbinary.data.code.tex))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/util\pgfplo
-tsutil.verb.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/libs\pgflib
-rarypgfplots.surfshading.code.tex
-\c@pgfplotslibrarysurf@no=\count317
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/sys\pgflibr
-arypgfplots.surfshading.pgfsys-pdftex.def)))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/util\pgfplo
-tscolormap.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/util\pgfplo
-tscolor.code.tex))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotssta
-ckedplots.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotsplo
-thandlers.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotsmes
-hplothandler.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotsmes
-hplotimage.code.tex)))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplots.sc
-aling.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotscoo
-rdprocessing.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplots.er
-rorbars.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplots.ma
-rkers.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotstic
-ks.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplots.pa
-ths.code.tex)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzlibrarydecorations.pathmorphing.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries/decora
-tions\pgflibrarydecorations.pathmorphing.code.tex))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/libs\tikzli
-brarypgfplots.contourlua.code.tex)
-\pgfplots@numplots=\count318
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/liststructure\pgfplotsdeque.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/util\pgfplotsbinary.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/util\pgfplotsbinary.data.code.tex)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/util\pgfplotsutil.verb.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/libs\pgflibrarypgfplots.surfshading.code.tex
+\c@pgfplotslibrarysurf@no=\count319
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/sys\pgflibrarypgfplots.surfshading.pgfsys-pdftex.def))) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/util\pgfplotscolormap.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/util\pgfplotscolor.code.tex)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotsstackedplots.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotsplothandlers.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotsmeshplothandler.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotsmeshplotimage.code.tex))) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplots.scaling.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotscoordprocessing.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplots.errorbars.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplots.markers.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplotsticks.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots\pgfplots.paths.code.tex) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.pathmorphing.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries/decorations\pgflibrarydecorations.pathmorphing.code.tex)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgfplots/libs\tikzlibrarypgfplots.contourlua.code.tex)
+\pgfplots@numplots=\count320
 \pgfplots@xmin@reg=\dimen286
 \pgfplots@xmax@reg=\dimen287
 \pgfplots@ymin@reg=\dimen288
 \pgfplots@ymax@reg=\dimen289
 \pgfplots@zmin@reg=\dimen290
 \pgfplots@zmax@reg=\dimen291
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzlibraryplotmarks.code.tex
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryplotmarks.code.tex
 File: tikzlibraryplotmarks.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries\pgflib
-raryplotmarks.code.tex
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/libraries\pgflibraryplotmarks.code.tex
 File: pgflibraryplotmarks.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-)))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/algorithms\algorithm.s
-ty
-Package: algorithm 2009/08/24 v0.1 Document Style `algorithm' - floating enviro
-nment
+))) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/algorithms\algorithm.sty
+Package: algorithm 2009/08/24 v0.1 Document Style `algorithm' - floating environment
 \@float@every@algorithm=\toks55
-\c@algorithm=\count319
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/algorithmicx\algpseudo
-code.sty
+\c@algorithm=\count321
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/algorithmicx\algpseudocode.sty
 Package: algpseudocode 
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/algorithmicx\algorithm
-icx.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/algorithmicx\algorithmicx.sty
 Package: algorithmicx 2005/04/27 v1.2 Algorithmicx
 
 Document Style algorithmicx 1.2 - a greatly improved `algorithmic' style
-\c@ALG@line=\count320
-\c@ALG@rem=\count321
-\c@ALG@nested=\count322
+\c@ALG@line=\count322
+\c@ALG@rem=\count323
+\c@ALG@nested=\count324
 \ALG@tlm=\skip71
 \ALG@thistlm=\skip72
-\c@ALG@Lnr=\count323
-\c@ALG@blocknr=\count324
-\c@ALG@storecount=\count325
-\c@ALG@tmpcounter=\count326
+\c@ALG@Lnr=\count325
+\c@ALG@blocknr=\count326
+\c@ALG@storecount=\count327
+\c@ALG@tmpcounter=\count328
 \ALG@tmplength=\skip73
 )
 Document Style - pseudocode environments for use with the `algorithmicx' style
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/listings\listings.sty
-\lst@mode=\count327
-\lst@gtempboxa=\box94
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/listings\listings.sty
+\lst@mode=\count329
+\lst@gtempboxa=\box95
 \lst@token=\toks56
-\lst@length=\count328
+\lst@length=\count330
 \lst@currlwidth=\dimen292
-\lst@column=\count329
-\lst@pos=\count330
+\lst@column=\count331
+\lst@pos=\count332
 \lst@lostspace=\dimen293
 \lst@width=\dimen294
-\lst@newlines=\count331
-\lst@lineno=\count332
+\lst@newlines=\count333
+\lst@lineno=\count334
 \lst@maxwidth=\dimen295
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/listings\lstmisc.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2020/03/24 1.8d (Carsten Heinz)
-\c@lstnumber=\count333
-\lst@skipnumbers=\count334
-\lst@framebox=\box95
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/listings\listings.cfg
+\c@lstnumber=\count335
+\lst@skipnumbers=\count336
+\lst@framebox=\box96
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/listings\listings.cfg
 File: listings.cfg 2020/03/24 1.8d listings configuration
 ))
 Package: listings 2020/03/24 1.8d (Carsten Heinz)
@@ -1009,18 +702,12 @@ Package: listings 2020/03/24 1.8d (Carsten Heinz)
 LaTeX Info: Redefining \cite on input line 302.
 LaTeX Info: Redefining \nocite on input line 332.
 Package: cite 2015/02/27  v 5.5
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/listofitems\listofitems.sty (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/listofitems\listofitems.tex
+\loi_cnt_foreach_nest=\count337
+\loi_nestcnt=\count338
 )
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/listofitems\listofitem
-s.sty
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/listofitems\listofit
-ems.tex
-\loi_cnt_foreach_nest=\count335
-\loi_nestcnt=\count336
-)
-Package: listofitems 2024/03/09 v1.65 Grab items in lists using user-specified 
-sep char (CT)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/contour\contour.sty
+Package: listofitems 2024/03/09 v1.65 Grab items in lists using user-specified sep char (CT)
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/contour\contour.sty
 Package: contour 2004/11/18 v2.14 Print contoured text (HH, MH)
 \con@length=\skip74
 
@@ -1031,23 +718,17 @@ File: contour.cfg 2004/11/18 v2.14 Print contoured text (HH, MH)
 contour: Using driver file `pdftex.cnt'.
 (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/contour\pdftex.cnt
 File: pdftex.cnt 2004/11/18 v2.14 Print contoured text (HH, MH)
-))
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/frontendlayer/libr
-aries\tikzlibraryexternal.code.tex
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/ti
-kz/libraries\tikzexternalshared.code.tex))
+)) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/pgf/frontendlayer/libraries\tikzlibraryexternal.code.tex (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/pgf/frontendlayer/tikz/libraries\tikzexternalshared.code.tex))
 \openout3 = `main.auxlock'.
 
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/appendix\appendix.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/appendix\appendix.sty
 Package: appendix 2020/02/08 v1.2c extra appendix facilities
-\c@@pps=\count337
-\c@@ppsavesec=\count338
-\c@@ppsaveapp=\count339
+\c@@pps=\count339
+\c@@ppsavesec=\count340
+\c@@ppsaveapp=\count341
 ) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/caption\caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/caption\caption3.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/caption\caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
 \caption@tempdima=\dimen296
 \captionmargin=\dimen297
@@ -1059,20 +740,18 @@ Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
 \caption@hangindent=\dimen303
 Package caption Info: Standard document class detected.
 )
-\c@caption@flags=\count340
-\c@continuedfloat=\count341
+\c@caption@flags=\count342
+\c@continuedfloat=\count343
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: listings package is loaded.
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/caption\subcaption.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/caption\subcaption.sty
 Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
 Package caption Info: New subtype `subfigure' on input line 238.
-\c@subfigure=\count342
+\c@subfigure=\count344
 Package caption Info: New subtype `subtable' on input line 238.
-\c@subtable=\count343
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/booktabs\booktabs.sty
+\c@subtable=\count345
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/booktabs\booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \heavyrulewidth=\dimen304
 \lightrulewidth=\dimen305
@@ -1084,17 +763,16 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \cmidrulesep=\dimen311
 \cmidrulekern=\dimen312
 \defaultaddspace=\dimen313
-\@cmidla=\count344
-\@cmidlb=\count345
+\@cmidla=\count346
+\@cmidlb=\count347
 \@aboverulesep=\dimen314
 \@belowrulesep=\dimen315
-\@thisruleclass=\count346
-\@lastruleclass=\count347
+\@thisruleclass=\count348
+\@lastruleclass=\count349
 \@thisrulewidth=\dimen316
-) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/titlesec\titlesec.st
-y
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/titlesec\titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
-\ttl@box=\box96
+\ttl@box=\box97
 \beforetitleunit=\skip75
 \aftertitleunit=\skip76
 \ttl@plus=\dimen317
@@ -1104,31 +782,19 @@ Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \titlewidthlast=\dimen320
 \titlewidthfirst=\dimen321
 )
-\c@definition=\count348
-\c@example=\count349
-\c@teorema=\count350
-\c@observation=\count351
-\c@lemma=\count352
-\c@corollary=\count353
-\c@proposition=\count354
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/l3backend\l3backend-pd
-ftex.def
+\c@definition=\count350
+\c@example=\count351
+\c@teorema=\count352
+\c@observation=\count353
+\c@lemma=\count354
+\c@corollary=\count355
+\c@proposition=\count356
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/l3backend\l3backend-pdftex.def
 File: l3backend-pdftex.def 2021-08-04 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count355
-\l__pdf_internal_box=\box97
-) (main.aux
-LaTeX Info: Redefining \. on input line 21.
-LaTeX Info: Redefining \% on input line 21.
+\l__color_backend_stack_int=\count357
+\l__pdf_internal_box=\box98
 )
-Runaway argument?
-{{\caption@xref {fig:pointnet1}{ on input line 70}}{68}{PointNet}{fig\ETC.
-! File ended while scanning use of \@newl@bel.
-<inserted text> 
-                \par 
-l.6 \begin{document}
-                    
-? 
+No file main.aux.
 \openout1 = `main.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 6.
@@ -1149,30 +815,25 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 6.
 LaTeX Font Info:    ... okay on input line 6.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 6.
 LaTeX Font Info:    ... okay on input line 6.
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/context/base/mkii\supp-pdf.m
-kii
+LaTeX Info: Redefining \. on input line 6.
+LaTeX Info: Redefining \% on input line 6.
+(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count356
+\scratchcounter=\count358
 \scratchdimen=\dimen322
-\scratchbox=\box98
-\nofMPsegments=\count357
-\nofMParguments=\count358
+\scratchbox=\box99
+\nofMPsegments=\count359
+\nofMParguments=\count360
 \everyMPshowfont=\toks58
-\MPscratchCnt=\count359
+\MPscratchCnt=\count361
 \MPscratchDim=\dimen323
-\MPnumerator=\count360
-\makeMPintoPDFobject=\count361
+\MPnumerator=\count362
+\makeMPintoPDFobject=\count363
 \everyMPtoPDFconversion=\toks59
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/epstopdf-pkg\epstopdf-
-base.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
-Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
-85.
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/00miktex\epstopdf-sys.
-cfg
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
 *geometry* driver: auto-detecting
@@ -1212,294 +873,475 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 Package hyperref Info: Link coloring OFF on input line 6.
 (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/hyperref\nameref.sty
 Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/refcount\refcount.sty
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/refcount\refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
-)
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/gettitlestring\getti
-tlestring.sty
+) (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/generic/gettitlestring\gettitlestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 )
-\c@section@level=\count362
+\c@section@level=\count364
 )
 LaTeX Info: Redefining \ref on input line 6.
 LaTeX Info: Redefining \pageref on input line 6.
 LaTeX Info: Redefining \nameref on input line 6.
- (main.out) (main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
-LaTeX Info: Redefining \. on input line 6.
-LaTeX Info: Redefining \% on input line 6.
 
-Package pgfplots notification 'compat/show suggested version=true': document ha
-s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+Package pgfplots notification 'compat/show suggested version=true': document has been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
 
-\c@lstlisting=\count363
+\c@lstlisting=\count365
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
-(sec/portada/portada.tex [1
+(sec/portada/portada.tex
+<img//escudo_unam.jpeg, id=6, 157.58875pt x 175.65625pt>
+File: img//escudo_unam.jpeg Graphic file (type jpg)
+<use img//escudo_unam.jpeg>
+Package pdftex.def Info: img//escudo_unam.jpeg  used on input line 81.
+(pdftex.def)             Requested size: 75.6345pt x 84.07549pt.
+<img//escudo_ciencias.jpeg, id=7, 157.58875pt x 170.6375pt>
+File: img//escudo_ciencias.jpeg Graphic file (type jpg)
+<use img//escudo_ciencias.jpeg>
+Package pdftex.def Info: img//escudo_ciencias.jpeg  used on input line 81.
+(pdftex.def)             Requested size: 75.6249pt x 81.42598pt.
+
+sec/portada/portada.tex:81: Undefined control sequence.
+<argument> {\portadatam {12}\CarreraDos 
+                                        }
+l.81 \end{titlepage}
+                    
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+[1
 
 
-{C:/Users/mauri/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]) (main.toc
-LaTeX Info: Redefining \. on input line 1.
-LaTeX Info: Redefining \% on input line 1.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 4.
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsfonts\umsa.fd
-File: umsa.fd 2013/01/14 v3.01 AMS symbols A
-)
-LaTeX Font Info:    Trying to load font information for U+msb on input line 4.
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsfonts\umsb.fd
-File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 4.
-
-
-(C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/jknappen\ursfs.fd
-File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
-)
-[2
-
-])
+{C:/Users/mauri/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/enc/dvips/base/8r.enc} <./img//escudo_unam.jpeg> <./img//escudo_ciencias.jpeg>])
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
-LaTeX Info: Redefining \. on input line 11.
-LaTeX Info: Redefining \% on input line 11.
- [3] (sec/cap_1/1_Intro.tex
+ [2
+
+] (sec/cap_1/1_Intro.tex
 Cap\'{\i }tulo 1.
-) (sec/cap_2/2_GraficasYSuperfices.tex [4
+) (sec/cap_2/2_GraficasYSuperfices.tex [3
 
 ]
 Cap\'{\i }tulo 2.
 
-LaTeX Warning: Citation `prieto_topologia_2003' on page 5 undefined on input li
-ne 6.
+LaTeX Warning: Reference `cap:redes' on page 4 undefined on input line 4.
 
 
-LaTeX Warning: Citation `munkres_topology_2000' on page 5 undefined on input li
-ne 6.
+LaTeX Warning: Reference `cap:muestreo' on page 4 undefined on input line 4.
 
 
-LaTeX Warning: Citation `pressley' on page 5 undefined on input line 6.
+LaTeX Warning: Citation `prieto_topologia_2003' on page 4 undefined on input line 6.
 
 
-LaTeX Warning: Citation `minian_complejos_simpliciales_poliedros' on page 5 und
-efined on input line 6.
+LaTeX Warning: Citation `munkres_topology_2000' on page 4 undefined on input line 6.
 
 
-LaTeX Warning: Citation `haru' on page 5 undefined on input line 6.
+LaTeX Warning: Citation `pressley' on page 4 undefined on input line 6.
 
 
-LaTeX Warning: Citation `diestel' on page 5 undefined on input line 6.
+LaTeX Warning: Citation `minian_complejos_simpliciales_poliedros' on page 4 undefined on input line 6.
 
 
-LaTeX Warning: Reference `ap:basicas' on page 5 undefined on input line 11.
+LaTeX Warning: Citation `haru' on page 4 undefined on input line 6.
 
-[5
+
+LaTeX Warning: Citation `diestel' on page 4 undefined on input line 6.
+
+[4
 
 ]
-Package hyperref Info: bookmark level for unknown definition defaults to 0 on i
-nput line 17.
+Package hyperref Info: bookmark level for unknown definition defaults to 0 on input line 17.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 20.
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 20.
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 20.
+ (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/jknappen\ursfs.fd
+File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
+)
+Package hyperref Info: bookmark level for unknown example defaults to 0 on input line 40.
 
 
-LaTeX Warning: Reference `ap:basicas' on page 6 undefined on input line 37.
+LaTeX Warning: Reference `fig:cerrado' on page 5 undefined on input line 67.
 
-Package hyperref Info: bookmark level for unknown example defaults to 0 on inpu
-t line 40.
 ===== Image 'tikz-cache/main-figure0' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 86.
 LaTeX Info: Redefining \% on input line 86.
-[6]
-Package hyperref Info: bookmark level for unknown proposition defaults to 0 on 
-input line 101.
+[5]
+Package hyperref Info: bookmark level for unknown proposition defaults to 0 on input line 101.
+
+
+LaTeX Warning: Reference `def:interior' on page 6 undefined on input line 125.
+
+
+LaTeX Warning: Reference `def:cerradura' on page 6 undefined on input line 125.
+
+
+LaTeX Warning: Reference `def:frontera' on page 6 undefined on input line 125.
+
 LaTeX Info: Redefining \. on input line 127.
 LaTeX Info: Redefining \% on input line 127.
- [7 <./tikz-cache/main-figure0.pdf>]
-Package hyperref Info: bookmark level for unknown teorema defaults to 0 on inpu
-t line 138.
+[6 <./tikz-cache/main-figure0.pdf>]
+Package hyperref Info: bookmark level for unknown teorema defaults to 0 on input line 138.
 LaTeX Info: Redefining \. on input line 171.
 LaTeX Info: Redefining \% on input line 171.
- [8]
+ [7]
+
+LaTeX Warning: Reference `fig:compacto' on page 8 undefined on input line 229.
+
 ===== Image 'tikz-cache/main-figure1' is up-to-date. ======
-Package hyperref Info: bookmark level for unknown lemma defaults to 0 on input 
-line 253.
+Package hyperref Info: bookmark level for unknown lemma defaults to 0 on input line 253.
 LaTeX Info: Redefining \. on input line 255.
 LaTeX Info: Redefining \% on input line 255.
-[9]
+[8]
+
+LaTeX Warning: Reference `lem:compacidad-subespacio' on page 9 undefined on input line 268.
+
 LaTeX Info: Redefining \. on input line 294.
 LaTeX Info: Redefining \% on input line 294.
- [10 <./tikz-cache/main-figure1.pdf>]
+[9 <./tikz-cache/main-figure1.pdf>]
 
-LaTeX Warning: Citation `lee_topological_manifolds_2011' on page 11 undefined o
-n input line 329.
+LaTeX Warning: Citation `lee_topological_manifolds_2011' on page 10 undefined on input line 329.
 
 LaTeX Info: Redefining \. on input line 330.
 LaTeX Info: Redefining \% on input line 330.
-[11]
+[10]
+
+LaTeX Warning: Reference `def:frontera' on page 11 undefined on input line 345.
+
+
+LaTeX Warning: Reference `teo:finitos-cerrados-hausdorff' on page 11 undefined on input line 345.
+
+
+LaTeX Warning: Reference `fig:silla' on page 11 undefined on input line 352.
+
+
+LaTeX Warning: Reference `def:variedad-topologica' on page 11 undefined on input line 363.
+
 ===== Image 'tikz-cache/main-figure2' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 391.
 LaTeX Info: Redefining \% on input line 391.
-[12]
+[11]
 LaTeX Info: Redefining \. on input line 421.
 LaTeX Info: Redefining \% on input line 421.
- [13 <./tikz-cache/main-figure2.pdf>]
-<img//simplice_1.png, id=472, 1126.2075pt x 1407.2575pt>
+ [12 <./tikz-cache/main-figure2.pdf>]
+
+LaTeX Warning: Reference `fig:complejos_simpliciales' on page 13 undefined on input line 443.
+
+<img//simplice_1.png, id=211, 1126.2075pt x 1407.2575pt>
 File: img//simplice_1.png Graphic file (type png)
 <use img//simplice_1.png>
 Package pdftex.def Info: img//simplice_1.png  used on input line 450.
 (pdftex.def)             Requested size: 127.1981pt x 158.92162pt.
-<img//simplice_2.png, id=473, 1126.2075pt x 1407.2575pt>
+<img//simplice_2.png, id=212, 1126.2075pt x 1407.2575pt>
 File: img//simplice_2.png Graphic file (type png)
 <use img//simplice_2.png>
 Package pdftex.def Info: img//simplice_2.png  used on input line 456.
 (pdftex.def)             Requested size: 127.1981pt x 158.92162pt.
-<img//simplice_3.png, id=474, 1126.2075pt x 1407.2575pt>
+<img//simplice_3.png, id=213, 1126.2075pt x 1407.2575pt>
 File: img//simplice_3.png Graphic file (type png)
 <use img//simplice_3.png>
 Package pdftex.def Info: img//simplice_3.png  used on input line 462.
 (pdftex.def)             Requested size: 127.1981pt x 158.92162pt.
 
+LaTeX Warning: Citation `minian_complejos_simpliciales_poliedros' on page 13 undefined on input line 480.
 
-LaTeX Warning: Citation `minian_complejos_simpliciales_poliedros' on page 14 un
-defined on input line 480.
+
+LaTeX Warning: Reference `teo:compactos-cerrados-hausdorff' on page 13 undefined on input line 482.
 
 LaTeX Info: Redefining \. on input line 483.
 LaTeX Info: Redefining \% on input line 483.
-[14 <./img//simplice_1.png (PNG copy)> <./img//simplice_2.png (PNG copy)> <./im
-g//simplice_3.png (PNG copy)>]
+[13 <./img//simplice_1.png (PNG copy)> <./img//simplice_2.png (PNG copy)> <./img//simplice_3.png (PNG copy)>]
 
-LaTeX Warning: Citation `munkres_topology_2000' on page 15 undefined on input l
-ine 500.
+LaTeX Warning: Reference `def:simplice-geometrico' on page 14 undefined on input line 484.
 
 
-LaTeX Warning: Citation `munkres_topology_2000' on page 15 undefined on input l
-ine 503.
+LaTeX Warning: Reference `cap:muestreo' on page 14 undefined on input line 484.
 
 
-LaTeX Warning: Citation `2025eulearn' on page 15 undefined on input line 503.
+LaTeX Warning: Reference `def:complejo-simplicial' on page 14 undefined on input line 492.
+
+
+LaTeX Warning: Citation `munkres_topology_2000' on page 14 undefined on input line 500.
+
+
+LaTeX Warning: Citation `munkres_topology_2000' on page 14 undefined on input line 503.
+
+
+LaTeX Warning: Citation `2025eulearn' on page 14 undefined on input line 503.
+
+
+LaTeX Warning: Reference `cap:resultados' on page 14 undefined on input line 503.
 
 LaTeX Info: Redefining \. on input line 520.
 LaTeX Info: Redefining \% on input line 520.
-[15]
+[14]
 ===== Image 'tikz-cache/main-figure3' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 586.
 LaTeX Info: Redefining \% on input line 586.
-[16]
+[15]
+
+LaTeX Warning: Reference `fig:G' on page 16 undefined on input line 587.
+
+
+LaTeX Warning: Reference `cap:redes' on page 16 undefined on input line 599.
+
+
+LaTeX Warning: Reference `cap:muestreo' on page 16 undefined on input line 599.
+
+
+LaTeX Warning: Reference `fig:vecindario-v2' on page 16 undefined on input line 599.
+
 ===== Image 'tikz-cache/main-figure4' is up-to-date. ======
+
+LaTeX Warning: Reference `cap:redes' on page 16 undefined on input line 676.
+
 LaTeX Info: Redefining \. on input line 677.
 LaTeX Info: Redefining \% on input line 677.
-[17 <./tikz-cache/main-figure3.pdf> <./tikz-cache/main-figure4.pdf>]
+[16 <./tikz-cache/main-figure3.pdf> <./tikz-cache/main-figure4.pdf>]
+
+LaTeX Warning: Reference `cap:muestreo' on page 17 undefined on input line 697.
+
+
+LaTeX Warning: Reference `fig:G' on page 17 undefined on input line 701.
+
+
+LaTeX Warning: Reference `fig:G' on page 17 undefined on input line 717.
+
+
+LaTeX Warning: Reference `cap:redes' on page 17 undefined on input line 736.
+
 LaTeX Info: Redefining \. on input line 737.
 LaTeX Info: Redefining \% on input line 737.
- [18]
+[17]
+
+LaTeX Warning: Reference `fig:G' on page 18 undefined on input line 746.
+
+
+LaTeX Warning: Reference `cap:muestreo' on page 18 undefined on input line 761.
+
+
+LaTeX Warning: Reference `fig:SG' on page 18 undefined on input line 773.
+
+
+LaTeX Warning: Reference `fig:G' on page 18 undefined on input line 773.
+
 ===== Image 'tikz-cache/main-figure5' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 808.
 LaTeX Info: Redefining \% on input line 808.
-[19]
+[18]
+
+LaTeX Warning: Reference `fig:GA' on page 19 undefined on input line 814.
+
 ===== Image 'tikz-cache/main-figure6' is up-to-date. ======
+
+LaTeX Warning: Reference `fig:G' on page 19 undefined on input line 847.
+
+
+LaTeX Warning: Reference `fig:G' on page 19 undefined on input line 847.
+
+
+LaTeX Warning: Reference `fig:GI' on page 19 undefined on input line 859.
+
 ===== Image 'tikz-cache/main-figure7' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 890.
 LaTeX Info: Redefining \% on input line 890.
-[20 <./tikz-cache/main-figure5.pdf> <./tikz-cache/main-figure6.pdf>]
+[19 <./tikz-cache/main-figure5.pdf> <./tikz-cache/main-figure6.pdf>]
+
+LaTeX Warning: Reference `cap:muestreo' on page 20 undefined on input line 893.
+
+
+LaTeX Warning: Reference `fig:camino' on page 20 undefined on input line 906.
+
+
+LaTeX Warning: Reference `fig:ciclo' on page 20 undefined on input line 906.
+
 ===== Image 'tikz-cache/main-figure8' is up-to-date. ======
 ===== Image 'tikz-cache/main-figure9' is up-to-date. ======
+
+LaTeX Warning: Reference `cap:muestreo' on page 20 undefined on input line 981.
+
 LaTeX Info: Redefining \. on input line 982.
 LaTeX Info: Redefining \% on input line 982.
-[21 <./tikz-cache/main-figure7.pdf> <./tikz-cache/main-figure8.pdf> <./tikz-cac
-he/main-figure9.pdf>]
+[20 <./tikz-cache/main-figure7.pdf> <./tikz-cache/main-figure8.pdf> <./tikz-cache/main-figure9.pdf>]
+
+LaTeX Warning: Reference `fig:conexa' on page 21 undefined on input line 988.
+
 ===== Image 'tikz-cache/main-figure10' is up-to-date. ======
 ===== Image 'tikz-cache/main-figure11' is up-to-date. ======
+
+LaTeX Warning: Reference `fig:puente' on page 21 undefined on input line 1073.
+
 LaTeX Info: Redefining \. on input line 1078.
 LaTeX Info: Redefining \% on input line 1078.
-[22 <./tikz-cache/main-figure10.pdf> <./tikz-cache/main-figure11.pdf>]
+[21 <./tikz-cache/main-figure10.pdf> <./tikz-cache/main-figure11.pdf>]
+
+LaTeX Warning: Reference `fig:aciclica' on page 22 undefined on input line 1093.
+
 ===== Image 'tikz-cache/main-figure12' is up-to-date. ======
-Package hyperref Info: bookmark level for unknown corollary defaults to 0 on in
-put line 1136.
+
+LaTeX Warning: Reference `prop:puentes-ciclos' on page 22 undefined on input line 1133.
+
+
+LaTeX Warning: Reference `def:arbol' on page 22 undefined on input line 1133.
+
+Package hyperref Info: bookmark level for unknown corollary defaults to 0 on input line 1136.
 LaTeX Info: Redefining \. on input line 1155.
 LaTeX Info: Redefining \% on input line 1155.
-[23 <./tikz-cache/main-figure12.pdf>]) (sec/cap_3/3_GNNs.tex
+[22 <./tikz-cache/main-figure12.pdf>]
+
+LaTeX Warning: Reference `cor:arbol-puentes' on page 23 undefined on input line 1180.
+
+
+LaTeX Warning: Reference `teo:caracterizaciones-arbol' on page 23 undefined on input line 1196.
+
+
+LaTeX Warning: Reference `cap:muestreo' on page 23 undefined on input line 1196.
+
+
+LaTeX Warning: Reference `cap:redes' on page 23 undefined on input line 1198.
+
+
+LaTeX Warning: Reference `cap:muestreo' on page 23 undefined on input line 1198.
+
+) (sec/cap_3/3_GNNs.tex
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [23]
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
  [24]
-LaTeX Info: Redefining \. on input line 1.
-LaTeX Info: Redefining \% on input line 1.
- [25]
 Cap\'{\i }tulo 3.
 
-LaTeX Warning: Citation `Goodfellow-et-al-2016' on page 26 undefined on input l
-ine 9.
+LaTeX Warning: Reference `cap:graficasysuperficies' on page 25 undefined on input line 5.
 
 
-LaTeX Warning: Citation `graph_representation_learning' on page 26 undefined on
- input line 9.
+LaTeX Warning: Reference `cap:muestreo' on page 25 undefined on input line 7.
+
+
+LaTeX Warning: Reference `cap:resultados' on page 25 undefined on input line 7.
+
+
+LaTeX Warning: Reference `fig:red_neuronal_multicapa' on page 25 undefined on input line 9.
+
+
+LaTeX Warning: Citation `Goodfellow-et-al-2016' on page 25 undefined on input line 9.
+
+
+LaTeX Warning: Citation `graph_representation_learning' on page 25 undefined on input line 9.
 
 ===== Image 'tikz-cache/main-figure13' is up-to-date. ======
-[26
+[25
 
  <./tikz-cache/main-figure13.pdf>]
 ===== Image 'tikz-cache/main-figure14' is up-to-date. ======
+
+LaTeX Warning: Reference `def:perceptron' on page 26 undefined on input line 115.
+
+
+LaTeX Warning: Reference `fig:perceptron' on page 26 undefined on input line 115.
+
+
+LaTeX Warning: Reference `fig:clasificador_lineal' on page 26 undefined on input line 115.
+
 ===== Image 'tikz-cache/main-figure15' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 163.
 LaTeX Info: Redefining \% on input line 163.
-[27 <./tikz-cache/main-figure14.pdf>]
+[26 <./tikz-cache/main-figure14.pdf>]
+
+LaTeX Warning: Reference `fig:capa_red_neuronal' on page 27 undefined on input line 165.
+
 ===== Image 'tikz-cache/main-figure16' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 254.
 LaTeX Info: Redefining \% on input line 254.
-[28 <./tikz-cache/main-figure15.pdf>]
-Package hyperref Info: bookmark level for unknown observation defaults to 0 on 
-input line 256.
+[27 <./tikz-cache/main-figure15.pdf>]
+Package hyperref Info: bookmark level for unknown observation defaults to 0 on input line 256.
+
+
+LaTeX Warning: Reference `def:capa-densa' on page 28 undefined on input line 266.
+
+
+LaTeX Warning: Reference `fig:red_neuronal' on page 28 undefined on input line 282.
 
 ===== Image 'tikz-cache/main-figure17' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 351.
 LaTeX Info: Redefining \% on input line 351.
-[29 <./tikz-cache/main-figure16.pdf>]
+[28 <./tikz-cache/main-figure16.pdf>]
+
+LaTeX Warning: Reference `cap:resultados' on page 29 undefined on input line 355.
+
+
+LaTeX Warning: Reference `cap:muestreo' on page 29 undefined on input line 369.
+
 LaTeX Info: Redefining \. on input line 389.
 LaTeX Info: Redefining \% on input line 389.
- [30 <./tikz-cache/main-figure17.pdf>]
+[29 <./tikz-cache/main-figure17.pdf>]
 LaTeX Info: Redefining \. on input line 440.
 LaTeX Info: Redefining \% on input line 440.
-
-[31]
+ [30]
 ===== Image 'tikz-cache/main-figure18' is up-to-date. ======
-Package hyperref Info: bookmark level for unknown algorithm defaults to 0 on in
-put line 536.
+Package hyperref Info: bookmark level for unknown algorithm defaults to 0 on input line 536.
+
+LaTeX Warning: Reference `alg:descenso-gradiente' on page 31 undefined on input line 552.
+
+
+LaTeX Warning: Reference `fig:backpropagation' on page 31 undefined on input line 555.
+
 LaTeX Info: Redefining \. on input line 556.
 LaTeX Info: Redefining \% on input line 556.
-[32 <./tikz-cache/main-figure18.pdf>]
+[31 <./tikz-cache/main-figure18.pdf>]
 ===== Image 'tikz-cache/main-figure19' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 680.
 LaTeX Info: Redefining \% on input line 680.
-[33 <./tikz-cache/main-figure19.pdf>]
+[32 <./tikz-cache/main-figure19.pdf>]
+
+LaTeX Warning: Reference `def:gradiente-riesgo-empirico' on page 33 undefined on input line 718.
+
+
+LaTeX Warning: Reference `alg:backpropagation' on page 33 undefined on input line 748.
+
 LaTeX Info: Redefining \. on input line 749.
 LaTeX Info: Redefining \% on input line 749.
- [34]
+[33]
 
-LaTeX Warning: Citation `Goodfellow-et-al-2016' on page 35 undefined on input l
-ine 795.
+LaTeX Warning: Citation `Goodfellow-et-al-2016' on page 34 undefined on input line 795.
 
 LaTeX Info: Redefining \. on input line 800.
 LaTeX Info: Redefining \% on input line 800.
-[35]
+[34]
 LaTeX Info: Redefining \. on input line 857.
 LaTeX Info: Redefining \% on input line 857.
- [36]
+ [35]
+
+LaTeX Warning: Reference `fig:convolucion2D' on page 36 undefined on input line 860.
+
 ===== Image 'tikz-cache/main-figure20' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 946.
 LaTeX Info: Redefining \% on input line 946.
-[37 <./tikz-cache/main-figure20.pdf>]
+[36 <./tikz-cache/main-figure20.pdf>]
+
+LaTeX Warning: Reference `teo:convolucion-traslaciones' on page 37 undefined on input line 980.
+
 LaTeX Info: Redefining \. on input line 989.
 LaTeX Info: Redefining \% on input line 989.
- [38]
+[37]
 
-LaTeX Warning: Citation `Goodfellow-et-al-2016' on page 39 undefined on input l
-ine 996.
+LaTeX Warning: Citation `Goodfellow-et-al-2016' on page 38 undefined on input line 996.
 
 LaTeX Info: Redefining \. on input line 1048.
 LaTeX Info: Redefining \% on input line 1048.
-[39]
+[38]
 ===== Image 'tikz-cache/main-figure21' is up-to-date. ======
 
 Overfull \hbox (2.54955pt too wide) in paragraph at lines 1076--1188
@@ -1508,60 +1350,106 @@ Overfull \hbox (2.54955pt too wide) in paragraph at lines 1076--1188
 
 LaTeX Info: Redefining \. on input line 1195.
 LaTeX Info: Redefining \% on input line 1195.
-[40 <./tikz-cache/main-figure21.pdf>]
+[39 <./tikz-cache/main-figure21.pdf>]
 Overfull \hbox (7.54643pt too wide) in paragraph at lines 1198--1200
-[][]\OT1/cmr/bx/n/10 Definici^^Son 61 \OT1/cmr/m/n/10 (Ar-qui-tec-tu-ra de una 
-red neu-ro-nal con-vo-lu-cio-nal (CNN))\OT1/cmr/bx/n/10 . []\OT1/cmr/m/it/10 Se
-a $\OML/cmm/m/it/10 f \OT1/cmr/m/n/10 : \U/msb/m/n/10 R[] [][]\OMS/cmsy/m/n/10 
-!
+[][]\OT1/cmr/bx/n/10 Definici^^Son 61 \OT1/cmr/m/n/10 (Ar-qui-tec-tu-ra de una red neu-ro-nal con-vo-lu-cio-nal (CNN))\OT1/cmr/bx/n/10 . []\OT1/cmr/m/it/10 Sea $\OML/cmm/m/it/10 f \OT1/cmr/m/n/10 : \U/msb/m/n/10 R[] [][]\OMS/cmsy/m/n/10 !
  []
 
+
+LaTeX Warning: Reference `fig:cnn-3d-simple-clean' on page 40 undefined on input line 1230.
+
 ===== Image 'tikz-cache/main-figure22' is up-to-date. ======
+
+LaTeX Warning: Reference `cap:graficasysuperficies' on page 40 undefined on input line 1331.
+
+
+LaTeX Warning: Reference `def:grafica-simple' on page 40 undefined on input line 1331.
+
+
+LaTeX Warning: Reference `def:vecindario' on page 40 undefined on input line 1331.
+
+
+LaTeX Warning: Reference `def:matriz-adyacencia' on page 40 undefined on input line 1331.
+
+
+LaTeX Warning: Reference `cap:muestreo' on page 40 undefined on input line 1333.
+
 LaTeX Info: Redefining \. on input line 1334.
 LaTeX Info: Redefining \% on input line 1334.
-[41]
+[40]
 
-LaTeX Warning: Citation `graph_representation_learning' on page 42 undefined on
- input line 1335.
+LaTeX Warning: Citation `graph_representation_learning' on page 41 undefined on input line 1335.
 
 ===== Image 'tikz-cache/main-figure23' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 1452.
 LaTeX Info: Redefining \% on input line 1452.
-[42 <./tikz-cache/main-figure22.pdf> <./tikz-cache/main-figure23.pdf>]
+[41 <./tikz-cache/main-figure22.pdf> <./tikz-cache/main-figure23.pdf>]
 ===== Image 'tikz-cache/main-figure24' is up-to-date. ======
+
+LaTeX Warning: Reference `def:funcion-perdida' on page 42 undefined on input line 1550.
+
 ===== Image 'tikz-cache/main-figure25' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 1564.
 LaTeX Info: Redefining \% on input line 1564.
-[43 <./tikz-cache/main-figure24.pdf>]
+[42 <./tikz-cache/main-figure24.pdf>]
+
+LaTeX Warning: Reference `fig:gnn-message-passing-formal' on page 43 undefined on input line 1596.
+
 ===== Image 'tikz-cache/main-figure26' is up-to-date. ======
 LaTeX Info: Redefining \. on input line 1758.
 LaTeX Info: Redefining \% on input line 1758.
-[44 <./tikz-cache/main-figure25.pdf>]
+[43 <./tikz-cache/main-figure25.pdf>]
 LaTeX Info: Redefining \. on input line 1758.
 LaTeX Info: Redefining \% on input line 1758.
- [45 <./tikz-cache/main-figure26.pdf>]
+ [44 <./tikz-cache/main-figure26.pdf>]
+
+LaTeX Warning: Reference `cap:resultados' on page 45 undefined on input line 1761.
+
+
+LaTeX Warning: Reference `cap:muestreo' on page 45 undefined on input line 1776.
+
+
+LaTeX Warning: Reference `def:matriz-encajes' on page 45 undefined on input line 1785.
+
+
+LaTeX Warning: Reference `def:equivarianza' on page 45 undefined on input line 1790.
+
 LaTeX Info: Redefining \. on input line 1798.
 LaTeX Info: Redefining \% on input line 1798.
+[45]
 
-[46]
+LaTeX Warning: Reference `cap:muestreo' on page 46 undefined on input line 1802.
 
-LaTeX Warning: Citation `graph_representation_learning' on page 47 undefined on
- input line 1813.
 
-<img/graph_convolutions.jpg, id=1473, 803.0pt x 401.5pt>
+LaTeX Warning: Citation `graph_representation_learning' on page 46 undefined on input line 1813.
+
+
+LaTeX Warning: Reference `def:grado-vertice' on page 46 undefined on input line 1818.
+
+
+LaTeX Warning: Reference `fig:graph_convolutions' on page 46 undefined on input line 1825.
+
+<img/graph_convolutions.jpg, id=1165, 803.0pt x 401.5pt>
 File: img/graph_convolutions.jpg Graphic file (type jpg)
 <use img/graph_convolutions.jpg>
 Package pdftex.def Info: img/graph_convolutions.jpg  used on input line 1829.
 (pdftex.def)             Requested size: 238.49341pt x 119.24402pt.
 
-LaTeX Warning: Citation `pointnet' on page 47 undefined on input line 1834.
+LaTeX Warning: Reference `cap:resultados' on page 46 undefined on input line 1834.
+
+
+LaTeX Warning: Citation `pointnet' on page 46 undefined on input line 1834.
 
 LaTeX Info: Redefining \. on input line 1836.
 LaTeX Info: Redefining \% on input line 1836.
-[47]) (sec/cap_4/4_MuestreoGeneral.tex
+[46]
+
+LaTeX Warning: Reference `cap:muestreo' on page 47 undefined on input line 1836.
+
+) (sec/cap_4/4_MuestreoGeneral.tex
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
- [48 <./img/graph_convolutions.jpg (PNG copy)>]
+ [47 <./img/graph_convolutions.jpg (PNG copy)>]
 Cap\'{\i }tulo 4.
 
 Overfull \hbox (32.92755pt too wide) in paragraph at lines 1--1
@@ -1569,230 +1457,384 @@ Overfull \hbox (32.92755pt too wide) in paragraph at lines 1--1
  []
 
 
-LaTeX Warning: Citation `Goodfellow-et-al-2016' on page 49 undefined on input l
-ine 5.
+LaTeX Warning: Reference `cap:graficasysuperficies' on page 48 undefined on input line 3.
 
 
-LaTeX Warning: Citation `bronstein2021geometric' on page 49 undefined on input 
-line 5.
+LaTeX Warning: Reference `cap:redes' on page 48 undefined on input line 3.
 
 
-LaTeX Warning: Citation `2025eulearn' on page 49 undefined on input line 5.
+LaTeX Warning: Reference `def:complejo-simplicial' on page 48 undefined on input line 3.
 
 
-LaTeX Warning: Reference `ap:codigo' on page 49 undefined on input line 7.
+LaTeX Warning: Reference `def:propagacion-mensajes' on page 48 undefined on input line 3.
 
 
-LaTeX Warning: Reference `ap:codigo' on page 49 undefined on input line 13.
+LaTeX Warning: Citation `Goodfellow-et-al-2016' on page 48 undefined on input line 5.
 
-[49
+
+LaTeX Warning: Citation `bronstein2021geometric' on page 48 undefined on input line 5.
+
+
+LaTeX Warning: Citation `2025eulearn' on page 48 undefined on input line 5.
+
+
+LaTeX Warning: Reference `def:conjunto-entrenamiento' on page 48 undefined on input line 5.
+
+
+LaTeX Warning: Reference `cap:resultados' on page 48 undefined on input line 5.
+
+
+LaTeX Warning: Reference `ap:codigo' on page 48 undefined on input line 7.
+
+
+LaTeX Warning: Reference `def:superficie' on page 48 undefined on input line 13.
+
+
+LaTeX Warning: Reference `ap:codigo' on page 48 undefined on input line 13.
+
+[48
 
 ]
-<img/cara.png, id=1500, 1541.76pt x 1027.84pt>
+
+LaTeX Warning: Reference `def:complejo-simplicial' on page 49 undefined on input line 17.
+
+
+LaTeX Warning: Reference `fig:dos_simplice_cara' on page 49 undefined on input line 17.
+
+<img/cara.png, id=1183, 1541.76pt x 1027.84pt>
 File: img/cara.png Graphic file (type png)
 <use img/cara.png>
 Package pdftex.def Info: img/cara.png  used on input line 21.
 (pdftex.def)             Requested size: 246.43874pt x 164.28523pt.
+
+LaTeX Warning: Reference `def:espacio-compacto' on page 49 undefined on input line 27.
+
+
+LaTeX Warning: Reference `def:frontera' on page 49 undefined on input line 38.
+
 LaTeX Info: Redefining \. on input line 58.
 LaTeX Info: Redefining \% on input line 58.
- [50 <./img/cara.png (PNG copy)>]
-<img/superficie.png, id=1513, 626.34pt x 366.61969pt>
+[49 <./img/cara.png (PNG copy)>]
+
+LaTeX Warning: Reference `def:espacio-compacto' on page 50 undefined on input line 76.
+
+
+LaTeX Warning: Reference `def:variedad-topologica' on page 50 undefined on input line 82.
+
+
+LaTeX Warning: Reference `def:superficie' on page 50 undefined on input line 113.
+
+<img/superficie.png, id=1192, 626.34pt x 366.61969pt>
 File: img/superficie.png Graphic file (type png)
 <use img/superficie.png>
 Package pdftex.def Info: img/superficie.png  used on input line 123.
 (pdftex.def)             Requested size: 246.43874pt x 144.25098pt.
 LaTeX Info: Redefining \. on input line 127.
 LaTeX Info: Redefining \% on input line 127.
- [51]
+[50]
+
+LaTeX Warning: Reference `prop:complejo-superficie-cerrada' on page 51 undefined on input line 131.
+
+
+LaTeX Warning: Reference `def:grafica-simple' on page 51 undefined on input line 148.
+
+
+LaTeX Warning: Reference `def:orden-tamano-adyacencia' on page 51 undefined on input line 162.
+
+
+LaTeX Warning: Reference `def:matriz-adyacencia' on page 51 undefined on input line 165.
+
 LaTeX Info: Redefining \. on input line 170.
 LaTeX Info: Redefining \% on input line 170.
- [52 <./img/superficie.png>]
-<img/complejosuperficie.png, id=1531, 1678.27pt x 944.52875pt>
+[51 <./img/superficie.png>]
+
+LaTeX Warning: Reference `def:arquitectura-gnn' on page 52 undefined on input line 172.
+
+
+LaTeX Warning: Reference `def:matriz-encajes' on page 52 undefined on input line 178.
+
+<img/complejosuperficie.png, id=1205, 1678.27pt x 944.52875pt>
 File: img/complejosuperficie.png Graphic file (type png)
 <use img/complejosuperficie.png>
 Package pdftex.def Info: img/complejosuperficie.png  used on input line 185.
 (pdftex.def)             Requested size: 246.43874pt x 138.68983pt.
+
+LaTeX Warning: Reference `fig:superficie_grafica' on page 52 undefined on input line 198.
+
+
+LaTeX Warning: Reference `def:arbol-generador' on page 52 undefined on input line 206.
+
+
+LaTeX Warning: Reference `def:subgrafica-generadora' on page 52 undefined on input line 206.
+
+
+LaTeX Warning: Reference `teo:existencia-arbol-generador' on page 52 undefined on input line 206.
+
+
+LaTeX Warning: Reference `teo:caracterizaciones-arbol' on page 52 undefined on input line 206.
+
+
+LaTeX Warning: Reference `def:arbol-generador-minimo' on page 52 undefined on input line 208.
+
+
+LaTeX Warning: Reference `fig:original_mst' on page 52 undefined on input line 208.
+
 LaTeX Info: Redefining \. on input line 209.
 LaTeX Info: Redefining \% on input line 209.
- [53 <./img/complejosuperficie.png (PNG copy)>]
+[52 <./img/complejosuperficie.png (PNG copy)>]
 ===== Image 'tikz-cache/main-figure27' is up-to-date. ======
+
+LaTeX Warning: Reference `alg:kruskal' on page 53 undefined on input line 328.
+
+
+LaTeX Warning: Reference `def:equivarianza-permutaciones' on page 53 undefined on input line 357.
+
 LaTeX Info: Redefining \. on input line 375.
 LaTeX Info: Redefining \% on input line 375.
-[54 <./tikz-cache/main-figure27.pdf>]
+[53 <./tikz-cache/main-figure27.pdf>]
 
-LaTeX Warning: Citation `Knuth' on page 55 undefined on input line 393.
+LaTeX Warning: Reference `alg:DFS' on page 54 undefined on input line 376.
+
+
+LaTeX Warning: Reference `def:vecindario' on page 54 undefined on input line 380.
+
+
+LaTeX Warning: Reference `def:propagacion-mensajes' on page 54 undefined on input line 380.
+
+
+LaTeX Warning: Citation `Knuth' on page 54 undefined on input line 393.
 
 LaTeX Info: Redefining \. on input line 407.
 LaTeX Info: Redefining \% on input line 407.
-[55]
-<img/muestreo.jpg, id=1576, 699.61375pt x 699.61375pt>
+[54]
+
+LaTeX Warning: Reference `alg:desviaciones' on page 55 undefined on input line 408.
+
+
+LaTeX Warning: Reference `XY' on page 55 undefined on input line 428.
+
+
+LaTeX Warning: Reference `fig:muestreo_esfera' on page 55 undefined on input line 440.
+
+<img/muestreo.jpg, id=1236, 699.61375pt x 699.61375pt>
 File: img/muestreo.jpg Graphic file (type jpg)
 <use img/muestreo.jpg>
 Package pdftex.def Info: img/muestreo.jpg  used on input line 444.
 (pdftex.def)             Requested size: 198.7425pt x 198.7408pt.
 LaTeX Info: Redefining \. on input line 450.
 LaTeX Info: Redefining \% on input line 450.
- [56]
-<img/Muestreo.png, id=1584, 1126.2075pt x 1407.2575pt>
+[55]
+<img/Muestreo.png, id=1244, 1126.2075pt x 1407.2575pt>
 File: img/Muestreo.png Graphic file (type png)
 <use img/Muestreo.png>
 Package pdftex.def Info: img/Muestreo.png  used on input line 487.
 (pdftex.def)             Requested size: 190.79109pt x 238.39316pt.
-<img/Muestreo2.png, id=1585, 1126.2075pt x 1407.2575pt>
+<img/Muestreo2.png, id=1245, 1126.2075pt x 1407.2575pt>
 File: img/Muestreo2.png Graphic file (type png)
 <use img/Muestreo2.png>
 Package pdftex.def Info: img/Muestreo2.png  used on input line 494.
 (pdftex.def)             Requested size: 190.79109pt x 238.39316pt.
-<img/Muestreo3.png, id=1586, 1126.2075pt x 1407.2575pt>
+<img/Muestreo3.png, id=1246, 1126.2075pt x 1407.2575pt>
 File: img/Muestreo3.png Graphic file (type png)
 <use img/Muestreo3.png>
 Package pdftex.def Info: img/Muestreo3.png  used on input line 504.
 (pdftex.def)             Requested size: 190.79109pt x 238.39316pt.
-<img/Muestreo4.png, id=1587, 1126.2075pt x 1407.2575pt>
+<img/Muestreo4.png, id=1247, 1126.2075pt x 1407.2575pt>
 File: img/Muestreo4.png Graphic file (type png)
 <use img/Muestreo4.png>
 Package pdftex.def Info: img/Muestreo4.png  used on input line 511.
 (pdftex.def)             Requested size: 190.79109pt x 238.39316pt.
 LaTeX Info: Redefining \. on input line 519.
 LaTeX Info: Redefining \% on input line 519.
- [57 <./img/muestreo.jpg>]
+ [56 <./img/muestreo.jpg>]
 
-LaTeX Warning: Reference `ap:codigo' on page 58 undefined on input line 524.
+LaTeX Warning: Reference `fig:seleccion-espacial' on page 57 undefined on input line 520.
+
+
+LaTeX Warning: Reference `ap:codigo' on page 57 undefined on input line 524.
 
 LaTeX Info: Redefining \. on input line 530.
 LaTeX Info: Redefining \% on input line 530.
-[58 <./img/Muestreo.png (PNG copy)> <./img/Muestreo2.png (PNG copy)> <./img/Mue
-streo3.png (PNG copy)> <./img/Muestreo4.png (PNG copy)>]
+[57 <./img/Muestreo.png (PNG copy)> <./img/Muestreo2.png (PNG copy)> <./img/Muestreo3.png (PNG copy)> <./img/Muestreo4.png (PNG copy)>]
+
+LaTeX Warning: Reference `def:matriz-adyacencia' on page 58 undefined on input line 532.
+
+
+LaTeX Warning: Reference `def:caminos-ciclos' on page 58 undefined on input line 566.
+
+
+LaTeX Warning: Reference `def:vertice-aislado' on page 58 undefined on input line 579.
+
+
+LaTeX Warning: Reference `fig:G' on page 58 undefined on input line 583.
+
+
+LaTeX Warning: Reference `cap:graficasysuperficies' on page 58 undefined on input line 584.
+
 LaTeX Info: Redefining \. on input line 595.
 LaTeX Info: Redefining \% on input line 595.
- [59]
+[58]
+
+LaTeX Warning: Reference `alg:elimnaAdyacencias' on page 59 undefined on input line 632.
+
 LaTeX Info: Redefining \. on input line 658.
 LaTeX Info: Redefining \% on input line 658.
- [60]
+[59]
 
-pdfTeX warning: pdflatex.exe (file ./img/figura_transferir_aislar.pdf): PDF inc
-lusion: found PDF version <1.7>, but at most version <1.5> allowed
-<img/figura_transferir_aislar.pdf, id=1616, 386.19484pt x 180.87976pt>
+pdfTeX warning: pdflatex (file ./img/figura_transferir_aislar.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<img/figura_transferir_aislar.pdf, id=1270, 386.19484pt x 180.87976pt>
 File: img/figura_transferir_aislar.pdf Graphic file (type pdf)
 <use img/figura_transferir_aislar.pdf>
-Package pdftex.def Info: img/figura_transferir_aislar.pdf  used on input line 6
-62.
+Package pdftex.def Info: img/figura_transferir_aislar.pdf  used on input line 662.
 (pdftex.def)             Requested size: 397.48499pt x 186.17021pt.
-LaTeX Info: Redefining \. on input line 676.
-LaTeX Info: Redefining \% on input line 676.
-[61 <./img/figura_transferir_aislar.pdf>]
-LaTeX Info: Redefining \. on input line 716.
-LaTeX Info: Redefining \% on input line 716.
- [62]
-LaTeX Info: Redefining \. on input line 724.
-LaTeX Info: Redefining \% on input line 724.
- [63]
 
-LaTeX Warning: Citation `Introduction-toalgorithm' on page 64 undefined on inpu
-t line 725.
+LaTeX Warning: Reference `def:orden-tamano-adyacencia' on page 60 undefined on input line 673.
+
+
+LaTeX Warning: Reference `alg:kruskal' on page 60 undefined on input line 673.
+
+
+LaTeX Warning: Reference `alg:DFS' on page 60 undefined on input line 673.
+
+
+LaTeX Warning: Reference `alg:generaPuntos' on page 60 undefined on input line 673.
+
+
+LaTeX Warning: Reference `alg:elimnaAdyacencias' on page 60 undefined on input line 673.
+
+LaTeX Info: Redefining \. on input line 674.
+LaTeX Info: Redefining \% on input line 674.
+[60 <./img/figura_transferir_aislar.pdf>]
+LaTeX Info: Redefining \. on input line 714.
+LaTeX Info: Redefining \% on input line 714.
+ [61]
+
+LaTeX Warning: Reference `alg:metodoGeneral' on page 62 undefined on input line 715.
+
+
+LaTeX Warning: Reference `def:orden-tamano-adyacencia' on page 62 undefined on input line 721.
+
+LaTeX Info: Redefining \. on input line 722.
+LaTeX Info: Redefining \% on input line 722.
+[62]
+
+LaTeX Warning: Citation `Introduction-toalgorithm' on page 63 undefined on input line 723.
+
+
+LaTeX Warning: Reference `def:matriz-adyacencia' on page 63 undefined on input line 723.
+
+
+LaTeX Warning: Reference `def:lista-adyacencia' on page 63 undefined on input line 723.
+
+
+LaTeX Warning: Reference `def:equivarianza-permutaciones' on page 63 undefined on input line 737.
+
+
+LaTeX Warning: Reference `cap:resultados' on page 63 undefined on input line 739.
 
 ) (sec/cap_5/5_Resultados.tex
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
- [64]
+ [63]
 Cap\'{\i }tulo 5.
 
-LaTeX Warning: Citation `2025eulearn' on page 65 undefined on input line 2.
+LaTeX Warning: Citation `2025eulearn' on page 64 undefined on input line 2.
 
 
-LaTeX Warning: Citation `2025eulearn' on page 65 undefined on input line 12.
+LaTeX Warning: Reference `cap:muestreo' on page 64 undefined on input line 2.
 
-[65
+
+LaTeX Warning: Citation `2025eulearn' on page 64 undefined on input line 12.
+
+[64
 
 ]
-<img/comparacion.png, id=1693, 1453.43pt x 1090.0725pt>
-File: img/comparacion.png Graphic file (type png)
-<use img/comparacion.png>
-Package pdftex.def Info: img/comparacion.png  used on input line 19.
-(pdftex.def)             Requested size: 397.48499pt x 298.11586pt.
-LaTeX Info: Redefining \. on input line 35.
-LaTeX Info: Redefining \% on input line 35.
- [66 <./img/comparacion.png (PNG copy)>]
-<img/DGCNN.png, id=1699, 1678.27pt x 944.52875pt>
-File: img/DGCNN.png Graphic file (type png)
-<use img/DGCNN.png>
-Package pdftex.def Info: img/DGCNN.png  used on input line 43.
-(pdftex.def)             Requested size: 397.48499pt x 223.69376pt.
-LaTeX Info: Redefining \. on input line 63.
-LaTeX Info: Redefining \% on input line 63.
- [67 <./img/DGCNN.png (PNG copy)>]
-<img/pointnet1.png, id=1706, 1678.27pt x 944.52875pt>
-File: img/pointnet1.png Graphic file (type png)
-<use img/pointnet1.png>
-Package pdftex.def Info: img/pointnet1.png  used on input line 69.
-(pdftex.def)             Requested size: 337.86465pt x 190.14186pt.
-<img/pointnet2.png, id=1707, 1148.79187pt x 614.295pt>
-File: img/pointnet2.png Graphic file (type png)
-<use img/pointnet2.png>
-Package pdftex.def Info: img/pointnet2.png  used on input line 76.
-(pdftex.def)             Requested size: 337.86465pt x 180.66241pt.
-LaTeX Info: Redefining \. on input line 88.
-LaTeX Info: Redefining \% on input line 88.
+<./svg-inkscape/comparacion_geometrica_svg-raw.pdf, id=1341, 968.61874pt x 401.5pt>
+File: ./svg-inkscape/comparacion_geometrica_svg-raw.pdf Graphic file (type pdf)
+<use ./svg-inkscape/comparacion_geometrica_svg-raw.pdf>
+Package pdftex.def Info: ./svg-inkscape/comparacion_geometrica_svg-raw.pdf  used on input line 21.
+(pdftex.def)             Requested size: 968.61638pt x 401.49901pt.
+LaTeX Info: Redefining \. on input line 42.
+LaTeX Info: Redefining \% on input line 42.
+ [65 <./svg-inkscape/comparacion_geometrica_svg-raw.pdf>]
+<./svg-inkscape/diagrama_dgcnn_svg-raw.pdf, id=1393, 1120.185pt x 415.5525pt>
+File: ./svg-inkscape/diagrama_dgcnn_svg-raw.pdf Graphic file (type pdf)
+<use ./svg-inkscape/diagrama_dgcnn_svg-raw.pdf>
+Package pdftex.def Info: ./svg-inkscape/diagrama_dgcnn_svg-raw.pdf  used on input line 46.
+(pdftex.def)             Requested size: 1120.18227pt x 415.55148pt.
+<./svg-inkscape/diagrama_pointnet_svg-raw.pdf, id=1394, 968.41798pt x 401.09851pt>
+File: ./svg-inkscape/diagrama_pointnet_svg-raw.pdf Graphic file (type pdf)
+<use ./svg-inkscape/diagrama_pointnet_svg-raw.pdf>
+Package pdftex.def Info: ./svg-inkscape/diagrama_pointnet_svg-raw.pdf  used on input line 74.
+(pdftex.def)             Requested size: 968.41562pt x 401.09752pt.
+<./svg-inkscape/diagrama_pointnet_salida_svg-raw.pdf, id=1395, 968.41798pt x 401.09851pt>
+File: ./svg-inkscape/diagrama_pointnet_salida_svg-raw.pdf Graphic file (type pdf)
+<use ./svg-inkscape/diagrama_pointnet_salida_svg-raw.pdf>
+Package pdftex.def Info: ./svg-inkscape/diagrama_pointnet_salida_svg-raw.pdf  used on input line 85.
+(pdftex.def)             Requested size: 968.41562pt x 401.09752pt.
+LaTeX Info: Redefining \. on input line 97.
+LaTeX Info: Redefining \% on input line 97.
+ [66 <./svg-inkscape/diagrama_dgcnn_svg-raw.pdf>]
+LaTeX Info: Redefining \. on input line 120.
+LaTeX Info: Redefining \% on input line 120.
+ [67 <./svg-inkscape/diagrama_pointnet_svg-raw.pdf> <./svg-inkscape/diagrama_pointnet_salida_svg-raw.pdf
 
-[68 <./img/pointnet1.png (PNG copy)> <./img/pointnet2.png>]
-<img/pointnetplus1.png, id=1714, 1678.27pt x 944.52875pt>
-File: img/pointnetplus1.png Graphic file (type png)
-<use img/pointnetplus1.png>
-Package pdftex.def Info: img/pointnetplus1.png  used on input line 112.
-(pdftex.def)             Requested size: 337.86465pt x 190.14186pt.
-<img/pointnetplus2.png, id=1715, 1145.02782pt x 610.53094pt>
-File: img/pointnetplus2.png Graphic file (type png)
-<use img/pointnetplus2.png>
-Package pdftex.def Info: img/pointnetplus2.png  used on input line 119.
-(pdftex.def)             Requested size: 337.86465pt x 180.15164pt.
-LaTeX Info: Redefining \. on input line 126.
-LaTeX Info: Redefining \% on input line 126.
- [69]
-LaTeX Info: Redefining \. on input line 149.
-LaTeX Info: Redefining \% on input line 149.
- [70 <./img/pointnetplus1.png (PNG copy)> <./img/pointnetplus2.png>]
+pdfTeX warning: pdflatex (file ./svg-inkscape/diagrama_pointnet_salida_svg-raw.pdf): PDF inclusion: multiple pdfs with page group included in a single page
+>]
+<./svg-inkscape/diagrama_pointnetpp_svg-raw.pdf, id=14985, 968.41798pt x 401.09851pt>
+File: ./svg-inkscape/diagrama_pointnetpp_svg-raw.pdf Graphic file (type pdf)
+<use ./svg-inkscape/diagrama_pointnetpp_svg-raw.pdf>
+Package pdftex.def Info: ./svg-inkscape/diagrama_pointnetpp_svg-raw.pdf  used on input line 128.
+(pdftex.def)             Requested size: 968.41562pt x 401.09752pt.
+<./svg-inkscape/diagrama_pointnetpp_salida_svg-raw.pdf, id=14986, 968.41798pt x 401.09851pt>
+File: ./svg-inkscape/diagrama_pointnetpp_salida_svg-raw.pdf Graphic file (type pdf)
+<use ./svg-inkscape/diagrama_pointnetpp_salida_svg-raw.pdf>
+Package pdftex.def Info: ./svg-inkscape/diagrama_pointnetpp_salida_svg-raw.pdf  used on input line 139.
+(pdftex.def)             Requested size: 968.41562pt x 401.09752pt.
+LaTeX Info: Redefining \. on input line 175.
+LaTeX Info: Redefining \% on input line 175.
+ [68 <./svg-inkscape/diagrama_pointnetpp_svg-raw.pdf> <./svg-inkscape/diagrama_pointnetpp_salida_svg-raw.pdf
 
-LaTeX Warning: Reference `tab:resultados_optimizacion' on page 71 undefined on 
-input line 153.
+pdfTeX warning: pdflatex (file ./svg-inkscape/diagrama_pointnetpp_salida_svg-raw.pdf): PDF inclusion: multiple pdfs with page group included in a single page
+>]
 
-LaTeX Info: Redefining \. on input line 177.
-LaTeX Info: Redefining \% on input line 177.
-[71]) (main.bbl
+LaTeX Warning: Reference `tab:resultados_optimizacion' on page 69 undefined on input line 179.
+
+LaTeX Info: Redefining \. on input line 201.
+LaTeX Info: Redefining \% on input line 201.
+[69])
+LaTeX Info: Redefining \. on input line 20.
+LaTeX Info: Redefining \% on input line 20.
+ [70] (main.bbl
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
- [72]
+ [71]
 Underfull \hbox (badness 2119) in paragraph at lines 25--29
-[]\OT1/cmr/m/n/10 Rodrigo Fritz, Pa-blo Su^^Sarez-Serrato, Vic-tor Mi-jan-gos, 
-Ana-yan-zi D. Martinez-
+[]\OT1/cmr/m/n/10 Rodrigo Fritz, Pa-blo Su^^Sarez-Serrato, Vic-tor Mi-jan-gos, Ana-yan-zi D. Martinez-
  []
 
-) (sec/apendice/apendice.tex [73
+) (sec/apendice/codigo.tex [72
 
 ]
 Ap\'{e}ndice A.
-) (sec/apendice/codigo.tex [74
-
-]
-Ap\'{e}ndice B.
 (C:\Users\mauri\AppData\Local\Programs\MiKTeX1\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2020/03/24 1.8d listings language file
 )
-Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
-nput line 6.
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 6.
 LaTeX Font Info:    Font shape `OT1/cmtt/bx/n' in size <9> not available
 (Font)              Font shape `OT1/cmtt/m/n' tried instead on input line 7.
-[75
+ [73
 
 ]
 LaTeX Info: Redefining \. on input line 97.
 LaTeX Info: Redefining \% on input line 97.
- [76] [77]
+ [74] [75]
 LaTeX Info: Redefining \. on input line 194.
 LaTeX Info: Redefining \% on input line 194.
- [78] [79])
-LaTeX Info: Redefining \. on input line 31.
-LaTeX Info: Redefining \% on input line 31.
- [80] (main.aux
+ [76] [77])
+LaTeX Info: Redefining \. on input line 30.
+LaTeX Info: Redefining \% on input line 30.
+ [78] (main.aux
 LaTeX Info: Redefining \. on input line 21.
 LaTeX Info: Redefining \% on input line 21.
 )
@@ -1802,60 +1844,27 @@ LaTeX Warning: There were undefined references.
 
 LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
 
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 61280720FF56FCA9C6B519497C25AD9A;9389.
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `main.out':
+(rerunfilecheck)             Before: <no file>
+(rerunfilecheck)             After:  AB93C2659090056471735799AB68918A;9234.
  ) 
 Here is how much of TeX's memory you used:
- 41922 strings out of 478906
- 945981 string characters out of 2851448
- 1974387 words of memory out of 3000000
- 58330 multiletter control sequences out of 15000+600000
- 413073 words of font info for 64 fonts, out of 8000000 for 9000
+ 42682 strings out of 478906
+ 964121 string characters out of 2851448
+ 2004943 words of memory out of 3000000
+ 59076 multiletter control sequences out of 15000+600000
+ 423263 words of font info for 75 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 88i,13n,86p,997b,2169s stack positions out of 5000i,500n,10000p,200000b,80000s
-<C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm
-/cmbx10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/a
-msfonts/cm/cmbx12.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type
-1/public/amsfonts/cm/cmbx7.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/f
-onts/type1/public/amsfonts/cm/cmbx8.pfb><C:/Users/mauri/AppData/Local/Programs/
-MiKTeX1/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Users/mauri/AppData/Local/
-Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmbxti10.pfb><C:/Users/mauri/Ap
-pData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Use
-rs/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmex10.p
-fb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/c
-mextra/cmex9.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/pub
-lic/amsfonts/cm/cmitt10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/font
-s/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/mauri/AppData/Local/Programs/Mi
-KTeX1/fonts/type1/public/amsfonts/cm/cmmi5.pfb><C:/Users/mauri/AppData/Local/Pr
-ograms/MiKTeX1/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/mauri/AppData
-/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/maur
-i/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/U
-sers/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmmi9.
-pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/
-cm/cmr10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/
-amsfonts/cm/cmr5.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1
-/public/amsfonts/cm/cmr6.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fon
-ts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/mauri/AppData/Local/Programs/MiK
-TeX1/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/mauri/AppData/Local/Prog
-rams/MiKTeX1/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/mauri/AppData/Lo
-cal/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmsl10.pfb><C:/Users/mauri/
-AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Us
-ers/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmsy5.p
-fb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/c
-m/cmsy6.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/a
-msfonts/cm/cmsy7.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1
-/public/amsfonts/cm/cmsy8.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fo
-nts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/mauri/AppData/Local/Programs/M
-iKTeX1/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/mauri/AppData/Local/
-Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C:/Users/mauri/AppD
-ata/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmtt9.pfb><C:/Users/m
-auri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/symbols/msbm10.
-pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/
-symbols/msbm7.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/pu
-blic/rsfs/rsfs10.pfb>
-Output written on main.pdf (80 pages, 18107098 bytes).
+ 99i,13n,97p,1128b,2204s stack positions out of 5000i,500n,10000p,200000b,80000s
+<C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmbx7.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmbx8.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmbxti10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cmextra/cmex9.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmitt10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmmi5.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmsl10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmsy5.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/cm/cmtt9.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/amsfonts/symbols/msbm7.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/public/rsfs/rsfs10.pfb><C:/Users/mauri/AppData/Local/Programs/MiKTeX1/fonts/type1/urw/times/utmr8a.pfb>
+Output written on main.pdf (78 pages, 16150682 bytes).
 PDF statistics:
- 2293 PDF objects out of 2487 (max. 8388607)
- 667 named destinations out of 1000 (max. 500000)
- 656 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 23971 PDF objects out of 26593 (max. 8388607)
+ 650 named destinations out of 1000 (max. 500000)
+ 258 words of extra memory for PDF output out of 10000 (max. 10000000)
 

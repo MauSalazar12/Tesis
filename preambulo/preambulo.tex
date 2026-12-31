@@ -1,19 +1,39 @@
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage{graphicx}
+\graphicspath{{img/}{../../img/}}
+
+% Portada de la Facultad de Ciencias. Coordenadas en puntos PDF.
+% Las coordenadas reproducen la hoja original en puntos PDF (1 bp).
+% x se mide desde el borde izquierdo; y, desde el borde superior.
+\DeclareFontFamily{OT1}{portada}{}
+\DeclareFontShape{OT1}{portada}{m}{n}{<-> ptmr7t}{}
+\newcommand{\portadatam}[1]{\fontencoding{OT1}\fontfamily{portada}\fontsize{#1bp}{#1bp}\selectfont}
+\newcommand{\portadamayor}[1]{{\portadatam{16.02}#1}}
+\newcommand{\portadamenor}[1]{{\portadatam{13.02}#1}}
+\newcommand{\portadacentrado}[4]{%
+  \put(#1,-#2){\makebox[0pt][c]{{\portadatam{#3}#4}}}}
+\newcommand{\portadaizquierda}[4]{%
+  \put(#1,-#2){\makebox[0pt][l]{{\portadatam{#3}#4}}}}
+
+\ifdefined\PortadaIndependiente
+    \expandafter\endinput
+\fi
+
 \usepackage{amsmath, amsthm, amssymb, amsfonts}
 \usepackage{thmtools}
-\usepackage{graphicx}
 \usepackage{setspace}
 \usepackage{geometry}
 \usepackage{float}
 \usepackage{amsthm}
 \usepackage{hyperref}
-\usepackage[utf8]{inputenc}
-\usepackage[spanish,es-noshorthands]{babel}
 \usepackage{framed}
 \usepackage[dvipsnames]{xcolor}
 \usepackage{mathrsfs}
 \usepackage{tcolorbox}
 \usepackage{tikz}
 \usepackage{tikz-3dplot}
+\usepackage[notransparent]{svg}
 \usetikzlibrary{positioning}
 \usetikzlibrary{fit} 
 \usetikzlibrary{matrix}
@@ -23,7 +43,6 @@
 \usetikzlibrary{decorations.pathreplacing}
 \usepackage{ragged2e}
 \usepackage{pgfplots}
-\usepackage{graphicx}
 \usepackage{algorithm}
 \usepackage{algpseudocode}
 \usepackage{listings}
@@ -91,7 +110,6 @@
   \Statex \hspace*{\algorithmicindent}\parbox[t]{.8\linewidth}{\raggedright #1}
 }
 
-\graphicspath{ {img/}}
 \pgfplotsset{compat=1.18}
 
 \colorlet{LightGray}{White!90!Periwinkle}

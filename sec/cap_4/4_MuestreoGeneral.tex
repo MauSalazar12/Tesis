@@ -667,9 +667,7 @@ pseudocódigo.
 \end{figure}
 
 
-
 \section{Método general para la reducción de nodos}
-
 La función \texttt{sampling} recibe el arreglo de coordenadas $x$, la matriz binaria original $\texttt{adjacency}=A$ y el número objetivo de nodos conservados \texttt{size}. Recibe además $\texttt{alcance}\geq0$ y el entero positivo $\texttt{esfera\_size}$. Para la descripción se supone una gráfica simple conexa de orden $\nu_G\geq1$, coordenadas alineadas con $A$ y $1\leq\texttt{size}\leq\nu_G$. El código no valida expresamente todas estas condiciones. Las salidas previstas son \texttt{new\_x}, con las coordenadas conservadas, y \texttt{new\_adj}, con la matriz reducida, sujetas a las limitaciones de implementación indicadas al final de esta sección.
 
 Según la Definición~\ref{def:orden-tamano-adyacencia}, \texttt{size} representa el \emph{orden objetivo}, no el tamaño de la gráfica, que es el número de aristas $\varepsilon_G$. El árbol del Algoritmo~\ref{alg:kruskal} y el recorrido del Algoritmo~\ref{alg:DFS} inicializan la lista de nodos pendientes. El Algoritmo~\ref{alg:generaPuntos} determina los puntos auxiliares y el Algoritmo~\ref{alg:elimnaAdyacencias} expresa el bloque de modificación de conexiones.
