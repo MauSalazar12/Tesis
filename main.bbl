@@ -48,6 +48,12 @@ D~Knuth.
 \newblock {\em The Art of Computer Programming}.
 \newblock ADDISON-WESLEY An Imprint of Addison Wesley Longman, Inc., 1998.
 
+\bibitem{lee_topological_manifolds_2011}
+John~M. Lee.
+\newblock {\em Introduction to Topological Manifolds}, volume 202 of {\em
+  Graduate Texts in Mathematics}.
+\newblock Springer, New York, 2 edition, 2011.
+
 \bibitem{minian_complejos_simpliciales_poliedros}
 E.~G. Minian.
 \newblock {\em Complejos Simpliciales y Poliedros (Introducci{\'o}n): Notas --
@@ -65,9 +71,10 @@ Andrew Pressley.
 \newblock {\em Elementary Differential Geometry}.
 \newblock Springer Undergraduate Mathematics Series, 2010.
 
-\bibitem{xu2019powerful}
-Keyulu Xu, Weihua Hu, Jure Leskovec, and Stefanie Jegelka.
-\newblock How powerful are graph neural networks?
-\newblock In {\em International Conference on Learning Representations}, 2019.
+\bibitem{pointnet}
+Charles~R. Qi, Hao Su, Kaichun Mo, and Leonidas~J. Guibas.
+\newblock Pointnet: Deep learning on point sets for 3d classification and
+  segmentation.
+\newblock {\em arXiv preprint}, arXiv:1612.00593, 2017.
 
 \end{thebibliography}

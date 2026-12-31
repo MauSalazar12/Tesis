@@ -1,25 +1,82 @@
+% Carátula de tesis — Facultad de Ciencias, UNAM.
+% Reconstrucción editable de la primera página del documento caratulas.pdf.
+% Compilación independiente desde la raíz del proyecto o desde sec/portada.
+\ifdefined\titlepage
+    \let\FinPortada\relax
+\else
+    \newcommand{\PortadaIndependiente}{}
+    \newcommand{\FinPortada}{\end{document}}
+    \documentclass[letterpaper,openany]{book}
+    \IfFileExists{preambulo/preambulo.tex}
+        {\input{preambulo/preambulo}}
+        {\input{../../preambulo/preambulo}}
+    \begin{document}
+\fi
+
+% ============ DATOS EDITABLES ============
+\newcommand{\TituloTesis}{TÍTULO DE LA TESIS}
+\newcommand{\CarreraUno}{MATEMÁTICO(A)}
+\newcommand{\NombreAlumno}{Hector Mauricio Salazar Ledesma}
+\newcommand{\NombreTutor}{TUTOR(A)}
+\newcommand{\Anio}{2027}
 
 \begin{titlepage}
-    \begin{center}
+\AddToHookNext{shipout/foreground}{%
+  \begingroup
+    \setlength{\unitlength}{1bp}%
+    % Escudos originales.
+    \put(99.30,-154.98){\includegraphics[width=75.3516bp,height=83.76bp]{escudo_unam.jpeg}}%
+    \put(99.18,-706.14){\includegraphics[width=75.3423bp,height=81.12bp]{escudo_ciencias.jpeg}}%
 
-        {\LARGE \textbf{Universidad Nacional Autónoma de México}} \\[1.5cm]
-        {\Large \textbf{Facultad de Ciencias}} \\[1cm]
+    % Líneas horizontales y verticales, con los grosores originales.
+    \put(198.72,-115.23){\rule{284.28bp}{2.22bp}}%
+    \put(198.72,-128.46){\rule{284.28bp}{0.72bp}}%
+    \put(119.70,-604.92){\rule{0.72bp}{426.42bp}}%
+    \put(135.27,-604.50){\rule{2.22bp}{426.42bp}}%
+    \put(151.62,-604.14){\rule{0.72bp}{426.42bp}}%
 
-        \rule{.8\linewidth}{0.4mm} \\[0.4cm]
-        {\Huge \textbf{Título de la Tesis}} \\[0.2cm]
-        \rule{.8\linewidth}{0.4mm} \\[1.5cm]
+    % Encabezado institucional.
+    \portadacentrado{341.4}{85.80}{13.02}{\portadamayor{U}\portadamenor{NIVERSIDAD }\portadamayor{N}\portadamenor{ACIONAL }\portadamayor{A}\portadamenor{UTÓNOMA}}
+    \portadacentrado{341.4}{104.16}{13.02}{\portadamenor{DE }\portadamayor{M}\portadamenor{ÉXICO}}
+    \portadacentrado{341.4}{163.98}{13.02}{\portadamayor{F}\portadamenor{ACULTAD DE }\portadamayor{C}\portadamenor{IENCIAS}}
 
-        \textbf{Tesis presentada para obtener el grado de} \\[0.5cm]
-        {\Large \textbf{Licenciado en Matemáticas}} \\[2cm]
+    % Título de la tesis (puede usar \\ para separar líneas).
+    \portadacentrado{341.4}{261.30}{12}{\shortstack[c]{\TituloTesis}}
 
-        \textbf{Presentado por:} \\[0.5cm]
-        {\Large \textbf{Hector Mauricio Salazar Ledesma}} \\[1.5cm]
+    % Palabra TESIS, con el espaciado de la hoja original.
+    \portadaizquierda{237.48}{369.18}{24}{T}
+    \portadaizquierda{288.14}{369.18}{24}{E}
+    \portadaizquierda{338.79}{369.18}{24}{S}
+    \portadaizquierda{388.13}{369.18}{24}{I}
+    \portadaizquierda{432.11}{369.18}{24}{S}
 
-        \textbf{Director de Tesis:} \\[0.5cm]
-        {\Large \textbf{Nombre del Director}} \\[2cm]
+    \portadacentrado{341.4}{426.90}{12}{QUE PARA OBTENER EL TÍTULO DE:}
+    \portadacentrado{341.4}{482.10}{12}{\CarreraUno}
+    \portadacentrado{341.4}{495.90}{12}{\CarreraDos}
 
-        {\Large \textbf{Ciudad Universitaria, México}} \\[0.5cm]
-        {\Large \textbf{\today}} 
+    % Palabra PRESENTA, con el espaciado de la hoja original.
+    \portadaizquierda{253.98}{537.30}{12}{P}
+    \portadaizquierda{275.65}{537.30}{12}{R}
+    \portadaizquierda{298.65}{537.30}{12}{E}
+    \portadaizquierda{320.97}{537.30}{12}{S}
+    \portadaizquierda{339.64}{537.30}{12}{E}
+    \portadaizquierda{361.97}{537.30}{12}{N}
+    \portadaizquierda{382.63}{537.30}{12}{T}
+    \portadaizquierda{401.95}{537.30}{12}{A}
+    \portadaizquierda{425.61}{537.30}{12}{:}
 
-    \end{center}
+    % Alumno y tutor; se mantienen las instrucciones de la plantilla original.
+    \portadacentrado{341.4}{592.50}{12}{\NombreAlumno}
+    \portadacentrado{341.4}{602.52}{7.98}{Empezar por nombre(s) y apellidos completos, con mayúsculas}
+    \portadacentrado{341.4}{643.08}{12}{\NombreTutor}
+    \portadacentrado{341.4}{653.10}{7.98}{Empezar por grado, nombre(s) y apellidos completos, con mayúsculas}
+    \portadacentrado{336}{693.66}{12}{\Anio}
+
+    % Texto pequeño debajo del escudo de la Facultad.
+    \portadacentrado{135}{711.06}{4.02}{{\portadatam{4.98}F}ACULTAD DE {\portadatam{4.98}C}IENCIAS}
+    \portadacentrado{135}{716.82}{4.02}{UNAM}
+  \endgroup
+}
+\null
 \end{titlepage}
+\FinPortada

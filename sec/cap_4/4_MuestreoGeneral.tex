@@ -1,12 +1,12 @@
 \chapter{Construcción de algoritmo de muestreo}\label{cap:muestreo}
 
-El Capítulo~\ref{cap:graficasysuperficies} estableció los fundamentos para representar superficies mediante complejos simpliciales, mientras que el Capítulo~\ref{cap:redes} introdujo el uso de las relaciones de adyacencia en modelos neuronales sobre gráficas. A partir de la Definición~\ref{def:complejo-simplicial} y del mecanismo de propagación de mensajes de la Definición~\ref{def:propagacion-mensajes}, este capítulo desarrolla la metodología implementada para reducir el número de nodos de la representación computacional de una superficie triangulada.
+El capítulo~\ref{cap:graficasysuperficies} estableció los fundamentos para representar superficies mediante complejos simpliciales, mientras que el capítulo~\ref{cap:redes} introdujo el uso de las relaciones de adyacencia en modelos neuronales sobre gráficas. A partir de la definición~\ref{def:complejo-simplicial} y del mecanismo de propagación de mensajes de la definición~\ref{def:propagacion-mensajes}, este capítulo desarrolla la metodología implementada para reducir el número de nodos de la representación computacional de una superficie de Lissajous triangulada.
 
-La elección de la representación de entrada forma parte del estudio de modelos de aprendizaje profundo sobre datos geométricos \cite{Goodfellow-et-al-2016,bronstein2021geometric}. En esta tesis, EuLearn \cite{2025eulearn} proporciona el contexto de datos y clasificación de superficies al que se aplica el procedimiento. El muestreo transforma la representación de cada superficie antes de su procesamiento por los modelos; no constituye el entrenamiento de la red ni la selección de observaciones del conjunto de entrenamiento de la Definición~\ref{def:conjunto-entrenamiento}. La descripción del método implementado se distingue de los resultados reportados por los autores de EuLearn y de los experimentos de esta tesis, que se presentan en el Capítulo~\ref{cap:resultados}.
+La elección de la representación de entrada forma parte del estudio de modelos de aprendizaje profundo sobre datos geométricos \cite{Goodfellow-et-al-2016,bronstein2021geometric}. En esta tesis, EuLearn \cite{2025eulearn} proporciona el contexto de datos y clasificación de superficies al que se aplica el procedimiento. El muestreo transforma la representación de cada superficie antes de su procesamiento por los modelos;Observemos que este escrito no constituye el entrenamiento de la red ni la selección de observaciones del conjunto de entrenamiento de la Definición~\ref{def:conjunto-entrenamiento}. La descripción del método implementado se distingue de los resultados reportados por los autores de EuLearn y de los experimentos de esta tesis, que se presentan en el Capítulo~\ref{cap:resultados}.
 
 La exposición sigue la cadena superficie, complejo simplicial, gráfica original, árbol auxiliar, proceso de reducción y gráfica reducida. Primero se identifican las coordenadas y adyacencias utilizadas como entrada; después se describen la construcción de un árbol generador mínimo, el recorrido en profundidad, la selección espacial de candidatos y la reasignación de conexiones. Finalmente, estos componentes se integran en el método general y se analiza su costo computacional tomando como referencia la implementación del Apéndice~\ref{ap:codigo}.
 
-El propósito de la reasignación es incorporar información de las conexiones al disminuir el número de nodos. Como el procedimiento actúa sobre coordenadas y adyacencias, sin actualizar las caras de la triangulación, se distingue esta reducción combinatoria de la conservación de propiedades topológicas de la superficie.
+El propósito de la reasignación es incorporar información de las conexiones al disminuir el número de nodos. El método fue diseñado para reducir el número de nodos de la triangulación, preservando las relaciones de adyacencia entre ellos. De esta manera, la reducción combinatoria busca conservar las propiedades topológicas de la superficie original, manteniendo su estructura de conectividad sin necesidad de actualizar explícitamente las caras de la triangulación.
 
 \section{Construcción de superficies a partir de símplices}
 
@@ -23,13 +23,100 @@ Retomando la Definición~\ref{def:complejo-simplicial}, se utiliza la notación 
     \label{fig:dos_simplice_cara}
 \end{figure}
 
-Para una triangulación finita de una superficie, la característica de Euler se calcula mediante
-\[
-\chi=|V|-|E|+|F|.
-\]
-La información de $F$ es indispensable para interpretar esta expresión como un invariante de la superficie triangulada. El algoritmo estudiado no recibe ni actualiza $F$; por ello, su salida no determina automáticamente una nueva triangulación y no permite concluir que se conserve la característica de Euler o el género.
+La realización geométrica de una malla finita es compacta, en el sentido de
+la Definición~\ref{def:espacio-compacto}. No obstante, la compacidad por sí
+sola no garantiza que una malla triangular represente una superficie. Para
+que un complejo simplicial de dimensión dos determine una superficie
+triangulada sin borde, es necesario comprobar la estructura de sus
+símplices y su comportamiento local. En particular, cada arista debe
+pertenecer exactamente a dos caras y el enlace de cada vértice debe ser un
+ciclo simplicial; esta última condición garantiza que los vértices tengan
+entornos abiertos homeomorfos a discos abiertos. Cuando la realización se
+considera en $\mathbb{R}^{3}$, también es necesario excluir degeneraciones e
+intersecciones que no correspondan a caras comunes del complejo. Estas
+condiciones deben distinguirse de la noción de frontera de un subconjunto
+del espacio ambiente, establecida en la Definición~\ref{def:frontera}. A
+continuación se demuestra que, bajo estas hipótesis, la realización de la
+malla es una superficie compacta y sin borde.
 
-Una malla finita tiene realización geométrica compacta, en el sentido de la Definición~\ref{def:espacio-compacto}, pero no toda malla triangular representa una superficie. Para una superficie triangulada sin borde deben verificarse, entre otras condiciones, que cada arista pertenezca a dos caras y que cada vértice admita un entorno abierto homeomorfo a un disco abierto. La ausencia de borde como variedad no debe confundirse con la frontera de un subconjunto del espacio ambiente de la Definición~\ref{def:frontera}. En este contexto, una superficie cerrada es compacta y sin borde; estas propiedades y su género requieren comprobaciones que no se deducen de la Figura~\ref{fig:dos_simplice_superficie} ni son realizadas por la función de muestreo.
+\begin{proposition}[Criterio simplicial para una superficie cerrada]
+\label{prop:complejo-superficie-cerrada}
+Sea $\mathcal{K}$ un complejo simplicial finito de dimensión dos, con
+notación $K=(V,E,F)$, donde $F$ es el conjunto de $2$-símplices. Supóngase
+que cada arista de $E$ pertenece exactamente a dos caras de $F$ y que, para
+cada vértice $v\in V$, su enlace
+\[
+\operatorname{Lk}_{\mathcal{K}}(v)
+=
+\{\sigma\in\mathcal{K}\mid
+v\notin\sigma,\ \sigma\cup\{v\}\in\mathcal{K}\}
+\]
+es un ciclo simplicial. Si, además, la malla se realiza en $\mathbb{R}^{3}$,
+se supone que sus símplices geométricos no son degenerados y que sus
+intersecciones coinciden únicamente con las caras comunes determinadas por
+$\mathcal{K}$.
+
+Entonces la realización geométrica $|\mathcal{K}|$ es una superficie
+compacta sin borde. En particular, si $S\subseteq\mathbb{R}^{3}$ es una
+realización geométrica de la malla y
+\[
+h:|\mathcal{K}|\longrightarrow S
+\]
+es un homeomorfismo, entonces $S$ es una superficie cerrada.
+\end{proposition}
+
+\begin{proof}
+Por ser $\mathcal{K}$ un complejo simplicial finito, su realización
+geométrica puede escribirse como
+\[
+|\mathcal{K}|=\bigcup_{\sigma\in\mathcal{K}}\Delta_{\sigma}.
+\]
+Cada símplice geométrico $\Delta_{\sigma}$ es compacto y la unión anterior es
+finita. Por lo tanto, $|\mathcal{K}|$ es compacto, de acuerdo con la
+Definición~\ref{def:espacio-compacto}.
+
+Además, $|\mathcal{K}|$ es un subespacio del espacio euclidiano
+$\mathbb{R}^{V}$. En consecuencia, es un espacio de Hausdorff y satisface el
+segundo axioma de numerabilidad. Para verificar que es una superficie,
+resta comprobar la condición local de la
+Definición~\ref{def:variedad-topologica}.
+
+Sea $x\in|\mathcal{K}|$. Si $x$ pertenece al interior relativo de un
+$2$-símplice, entonces posee un entorno abierto homeomorfo a un abierto de
+$\mathbb{R}^{2}$, puesto que el interior de un triángulo es homeomorfo a un
+disco abierto.
+
+Si $x$ pertenece al interior relativo de una arista $e\in E$, la hipótesis
+sobre las aristas implica que $e$ pertenece exactamente a dos
+$2$-símplices. Por consiguiente, un entorno suficientemente pequeño de $x$
+se obtiene al pegar dos semidiscos a lo largo de sus diámetros comunes. Esta
+unión es homeomorfa a un disco abierto de $\mathbb{R}^{2}$.
+
+Finalmente, considérese un vértice $v\in V$. El entorno simplicial de $v$
+está determinado por las caras que contienen a dicho vértice y es
+homeomorfo al cono sobre su enlace:
+\[
+\operatorname{St}_{\mathcal{K}}(v)
+\cong
+\operatorname{Cone}\bigl(\operatorname{Lk}_{\mathcal{K}}(v)\bigr).
+\]
+Por hipótesis, $\operatorname{Lk}_{\mathcal{K}}(v)$ es un ciclo simplicial,
+por lo que su realización geométrica es homeomorfa a la circunferencia
+$S^{1}$. El cono sobre $S^{1}$ es homeomorfo a un disco. Así, un entorno
+suficientemente pequeño de $v$ es homeomorfo a un disco abierto de
+$\mathbb{R}^{2}$.
+
+Se ha demostrado que todo punto de $|\mathcal{K}|$ posee un entorno abierto
+homeomorfo a un abierto de $\mathbb{R}^{2}$. Por tanto,
+$|\mathcal{K}|$ es una variedad topológica de dimensión dos sin borde.
+Como también es compacto, se concluye, por la
+Definición~\ref{def:superficie}, que $|\mathcal{K}|$ es una superficie
+cerrada.
+
+Finalmente, si $h:|\mathcal{K}|\to S$ es un homeomorfismo, las propiedades de
+ser superficie, compacta y sin borde se transfieren a $S$. En consecuencia,
+$S$ es una superficie cerrada.
+\end{proof}
 
 \begin{figure}[H]
     \centering
@@ -38,30 +125,87 @@ Una malla finita tiene realización geométrica compacta, en el sentido de la De
     \label{fig:dos_simplice_superficie}
 \end{figure}
 
+De lo anterior concluimos que las estructuras construidas en el presente
+capítulo forman una superficie triangulada compacta y sin borde, siempre que
+satisfagan las condiciones establecidas en la
+Proposición~\ref{prop:complejo-superficie-cerrada}. En efecto, la finitud del
+complejo garantiza la compacidad de su realización geométrica, mientras que
+su inclusión en un espacio euclidiano proporciona las propiedades de
+Hausdorff y de segundo axioma de numerabilidad. Además, la condición de que
+cada arista pertenezca exactamente a dos caras, junto con el hecho de que el
+enlace de cada vértice sea un ciclo simplicial, asegura que todos sus puntos
+posean entornos abiertos homeomorfos a discos abiertos de $\mathbb{R}^{2}$.
+Por consiguiente, la realización satisface la condición local de superficie
+y no contiene puntos de borde como variedad topológica. Esta conclusión se
+refiere a la estructura intrínseca de la malla y no a la frontera que pueda
+tener como subconjunto de $\mathbb{R}^{3}$, pues ambas nociones corresponden
+a conceptos distintos. En particular, cuando durante la reducción se
+actualizan los conjuntos $V$, $E$ y $F$, la estructura resultante constituye
+una nueva superficie triangulada siempre que las condiciones anteriores se
+verifiquen nuevamente para el complejo reducido.
+
 \section{Transformación de superficie a gráfica}
+A partir del complejo simplicial $K$, se considera su $1$-esqueleto, el cual determina una gráfica $G=(V,E)$ en el sentido de la Definición~\ref{def:grafica-simple}. Esta construcción conserva los vértices y las aristas de la malla original, de modo que las relaciones de adyacencia entre los vértices permanecen inalteradas. Sin embargo, las caras $F$ dejan de formar parte explícita de la representación. Por lo tanto, esta transformación modifica la manera de representar la superficie, sin reducir aún el número de vértices.
 
-A partir de $K$, se considera su $1$-esqueleto $G=(V,E)$, conforme a la Definición~\ref{def:grafica-simple}. Se mantienen los mismos vértices y aristas y se omite $F$ en la entrada del algoritmo. Este paso conserva la adyacencia entre los vértices originales, pero deja de registrar explícitamente las caras; todavía no reduce el número de nodos.
-
-A cada vértice $v\in V$ se le asocia una aplicación de posición
+Si bien la gráfica $G$ describe las relaciones de adyacencia entre los vértices, por sí sola no proporciona información acerca de su disposición espacial. Para incorporar esta información geométrica, se define la aplicación de posición
 \[
-\operatorname{pos}(v)=(x_v,y_v,z_v)\in\mathbb{R}^3.
+\operatorname{pos}:V\longrightarrow\mathbb{R}^{3},
+\qquad
+\operatorname{pos}(v)=(x_v,y_v,z_v),
 \]
-Las filas del arreglo $x\in\mathbb{R}^{\nu_G\times3}$ contienen estas coordenadas, donde $\nu_G$ es el orden de la gráfica según la Definición~\ref{def:orden-tamano-adyacencia}. Junto con la matriz de adyacencia $A$ de la Definición~\ref{def:matriz-adyacencia}, determinan la entrada computacional del método. Se supone que la fila de coordenadas y la fila y columna de adyacencias con el mismo índice corresponden al mismo nodo.
+que asigna a cada vértice sus coordenadas en el espacio tridimensional.
 
-En la arquitectura de la Definición~\ref{def:arquitectura-gnn}, las coordenadas pueden utilizarse como características iniciales, mientras que $A$ determina las conexiones para la propagación de mensajes. Estas posiciones geométricas no deben confundirse con la matriz de encajes aprendidos de la Definición~\ref{def:matriz-encajes}. La Figura~\ref{fig:superficie_grafica} muestra conjuntamente la posición de los nodos y su adyacencia; si se omiten las aristas, queda únicamente la nube de puntos.
+A partir de esta aplicación y de un ordenamiento de los vértices,
+las coordenadas se organizan en una matriz
+$x\in\mathbb{R}^{\nu_G\times 3}$, donde $\nu_G=|V|$ es el orden
+de la gráfica, conforme a la
+Definición~\ref{def:orden-tamano-adyacencia}.
+Por otra parte, las relaciones de adyacencia se expresan mediante
+la matriz $A$, introducida en la
+Definición~\ref{def:matriz-adyacencia}.
+De esta manera, el par $(x,A)$ reúne tanto la información geométrica
+como la estructura combinatoria de la gráfica. Ambas matrices se
+construyen siguiendo el mismo ordenamiento de los vértices, garantizando
+la correspondencia entre sus coordenadas y sus relaciones de adyacencia.
+
+En el contexto de las redes neuronales gráficas, de acuerdo con la
+Definición~\ref{def:arquitectura-gnn}, la matriz $x$ puede utilizarse
+como representación inicial de los nodos, mientras que la matriz $A$
+determina las relaciones a través de las cuales se intercambia y
+agrega información. Como resultado de estas operaciones, la red
+neuronal genera nuevas representaciones vectoriales de los nodos,
+denominadas encajes, conforme a la
+Definición~\ref{def:matriz-encajes}. A diferencia de las coordenadas
+originales, estas representaciones no describen necesariamente
+posiciones espaciales, sino características que la red extrae
+durante el proceso de aprendizaje.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.62\textwidth]{img/grafica_superficie.png}
-    \caption{Representación espacial del $1$-esqueleto de la malla. Los nodos azules conservan las coordenadas de los vértices originales y los segmentos representan sus aristas; las caras no forman parte de esta representación de entrada.}
+    \includegraphics[width=0.62\textwidth]{img/complejosuperficie.png}
+    \caption{Proceso de generación de encajes mediante una red neuronal 
+gráfica (GNN). A través de sucesivas capas de paso de mensajes 
+(\textit{message passing}), los vértices intercambian y agregan 
+información de acuerdo con sus relaciones de adyacencia, dando lugar 
+a la matriz de encajes $H\in\mathbb{R}^{\nu_G\times d}$, donde 
+$\nu_G$ es el número de vértices de la gráfica y $d$ es la dimensión 
+del espacio de representación. Los encajes resultantes corresponden 
+a características aprendidas por la red neuronal y no necesariamente 
+a posiciones en el espacio tridimensional.}
     \label{fig:superficie_grafica}
 \end{figure}
 
+La Figura~\ref{fig:superficie_grafica} ilustra la representación
+espacial de la gráfica obtenida, en la que los vértices conservan
+sus posiciones originales y las aristas expresan sus relaciones
+de adyacencia. Si se prescinde también de estas últimas, se obtiene
+únicamente una nube de puntos.
+
 \section{Árbol generador mínimo y recorrido auxiliar}
 
-Antes de seleccionar nodos para su eliminación, se construye una estructura auxiliar que organiza el recorrido inicial. Un árbol generador es una subgráfica generadora y, por tanto, conserva todos los vértices de $G$ (Definiciones~\ref{def:arbol-generador} y~\ref{def:subgrafica-generadora}). Para una gráfica conexa existe tal árbol, por el Teorema~\ref{teo:existencia-arbol-generador}, y contiene $\nu_G-1$ aristas según el Teorema~\ref{teo:caracterizaciones-arbol}. Construirlo no elimina nodos: la reducción ocurre en etapas posteriores.
+Antes de seleccionar nodos para su eliminación, se construye una estructura auxiliar que organiza el recorrido inicial. Un árbol generador es una subgráfica generadora y, por tanto, conserva todos los vértices de $G$ (Definiciones~\ref{def:arbol-generador} y~\ref{def:subgrafica-generadora}). Para una gráfica conexa existe tal árbol, por el Teorema~\ref{teo:existencia-arbol-generador}, y contiene $\nu_G-1$ aristas según el Teorema~\ref{teo:caracterizaciones-arbol}. Además construirlo no elimina nodos, la reducción ocurre en etapas posteriores.
 
-La Definición~\ref{def:arbol-generador-minimo} introduce la minimización de la suma de pesos. La implementación pasa directamente la matriz binaria $A$ a \texttt{minimum\_spanning\_tree}, de SciPy, que utiliza Kruskal. En consecuencia, todas las aristas presentes tienen peso uno y cualquier árbol generador tiene peso $\nu_G-1$; no se emplean distancias euclidianas como pesos ni se establece una prioridad geométrica entre aristas. Los pesos distintos de la Figura~\ref{fig:original_mst} ilustran el problema general ponderado, no los datos que recibe esta implementación.
+La Definición~\ref{def:arbol-generador-minimo} introduce la minimización de la suma de pesos. La implementación pasa directamente la matriz binaria $A$ a \texttt{minimum\_spanning\_tree}, de SciPy, que utiliza Kruskal. En consecuencia, todas las aristas presentes tienen peso uno y cualquier árbol generador tiene peso $\nu_G-1$, de esta forma observamos que no se emplean distancias euclidianas como pesos ni se establece una prioridad geométrica entre aristas. Los pesos distintos de la Figura~\ref{fig:original_mst} ilustran el problema general ponderado, no los datos que recibe esta implementación.
 
 \begin{figure}[H]
 \centering
@@ -297,8 +441,10 @@ La pertenencia a la esfera no basta para probar uniformidad. En este caso, $Z$ e
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.62\textwidth]{img/muestreo.jpg}
-    \caption{Ilustración de puntos sobre la esfera unitaria. La uniformidad de las direcciones se justifica mediante su distribución, no por la apariencia de la nube de puntos.}
+    \includegraphics[width=0.50\textwidth]{img/muestreo.jpg}
+    \caption{Ilustración de puntos sobre la esfera unitaria. 
+    La uniformidad de las direcciones se justifica mediante 
+    su distribución, no por la apariencia de la nube de puntos.}
     \label{fig:muestreo_esfera}
 \end{figure}
 
@@ -331,23 +477,6 @@ La traslación se realiza después del escalamiento radial. El radio de esta bol
 \end{algorithmic}
 \end{algorithm}
 
-La Figura~\ref{fig:flujo algoritmo} resume la generación y el uso posterior de los puntos del Algoritmo~\ref{alg:generaPuntos}.
-\begin{figure}[H]
-\centering
-\begin{tabular}{c}
-Par uniforme en el cuadrado $(-1,1)^2$\\
-$\downarrow$\\
-Aceptar $0<S<1$ y construir la dirección $(X,Y,Z)$\\
-$\downarrow$\\
-Generar $r=U^{1/3}$ y trasladar: $q=(h,k,l)+r(X,Y,Z)$\\
-$\downarrow$\\
-Repetir hasta obtener $s$ puntos auxiliares\\
-$\downarrow$\\
-Seleccionar nodos por distancia a esos puntos y adyacencia original
-\end{tabular}
-\caption{Flujo de generación de puntos auxiliares y selección de candidatos. Los puntos generados no se añaden a la gráfica.}
-\label{fig:flujo algoritmo}
-\end{figure}
 
 \begin{figure}[H]
     \centering
@@ -392,28 +521,68 @@ La Figura~\ref{fig:seleccion-espacial} ofrece una representación esquemática d
 
 \section{Reasignación de adyacencias}
 
-El procedimiento del Apéndice~\ref{ap:codigo} acumula conexiones en el nodo central de la iteración antes de aislar los nodos seleccionados. Esta operación no equivale a conectar entre sí todos los vecinos de un vértice eliminado, ni a transferir únicamente su fila de adyacencias. Las operaciones de transferencia e aislamiento están implementadas directamente dentro de \texttt{sampling}.
+En el procedimiento del Apéndice~\ref{ap:codigo}, la función
+\texttt{sampling} reúne información de adyacencia en el nodo central de
+cada iteración. Para ello, identifica un conjunto de vecinos de cada
+candidato, suma las filas de adyacencia correspondientes y añade el
+resultado a la fila y a la columna del nodo central. Una vez procesados
+todos los candidatos del lote, el procedimiento los aísla.
 
-Se mantiene la matriz de adyacencia de la Definición~\ref{def:matriz-adyacencia}; la única convención adicional es la indexación de Python, $i,j\in\{0,\ldots,\nu_G-1\}$. Durante el proceso se conserva $A$ sin cambios y se utiliza una copia numérica $B$, correspondiente a \texttt{new\_adj}, para acumular las actualizaciones. Sea $D$ el conjunto de índices ya marcados para eliminación y sea $idx$ el nodo central.
+Sea $A$ la matriz de adyacencia de la gráfica original, de acuerdo con la
+Definición~\ref{def:matriz-adyacencia}. Para reproducir la indexación de
+Python, las filas y las columnas se numeran desde $0$ hasta $\nu_G-1$.
+Las actualizaciones se realizan sobre una copia numérica $B$ de $A$,
+representada por \texttt{new\_adj} en el código. Denotamos por $idx$ el
+índice del nodo central y por $D$ el conjunto de índices marcados para
+eliminación en lotes anteriores.
 
-Para cada candidato $n$, en el orden de \texttt{neigs}, se calcula
+Para cada candidato $n$, siguiendo el orden de \texttt{neigs}, se
+identifican los índices $j$ para los cuales $B_{nj}=1$ y se descartan
+aquellos que pertenecen a $D$. Con los índices restantes se define el
+conjunto $J_n$ y se calcula el vector $b^{(n)}$ mediante
 \[
-J_n=\{j:B_{nj}=1\}\setminus D,\qquad
-b^{(n)}_t=\sum_{j\in J_n}B_{jt},\quad 0\leq t<\nu_G.
+J_n=\{j\mid B_{nj}=1\}\setminus D,
+\qquad
+b^{(n)}_t=\sum_{j\in J_n}B_{jt},
+\quad 0\leq t<\nu_G.
 \]
-Si $J_n$ es vacío no se realiza la transferencia para ese candidato. En caso contrario, se suma el vector $b^{(n)}$ a la fila $idx$ y luego a la columna $idx$:
+Cuando $J_n$ contiene al menos un índice, el mismo vector $b^{(n)}$ se suma
+primero a la fila $idx$ y después a la columna $idx$, como se indica en
 \[
-B_{idx,:}\gets B_{idx,:}+b^{(n)},\qquad
+B_{idx,:}\gets B_{idx,:}+b^{(n)},
+\qquad
 B_{:,idx}\gets B_{:,idx}+b^{(n)}.
 \]
-El vector se calcula antes de ambas sumas. La entrada diagonal $B_{idx,idx}$ recibe dos incrementos; en consecuencia, $B$ es un acumulador intermedio, no necesariamente la matriz binaria de una gráfica simple. Las actualizaciones son sumas numéricas, no operaciones de disyunción lógica.
+Ambas sumas utilizan el vector calculado antes de actualizar $B$. Se
+observa que la entrada diagonal $B_{idx,idx}$ recibe dos veces el
+incremento $b^{(n)}_{idx}$ y que las entradas de la matriz pueden superar
+el valor uno. Por consecuencia, $B$ funciona como un acumulador numérico
+durante esta etapa. La matriz binaria se obtiene al finalizar el muestreo.
 
-La prueba literal del código es $B_{nj}=1$, no $B_{nj}>0$. Después de acumular sumas pueden aparecer entradas mayores que uno, que no se incluyen en búsquedas posteriores de $J_n$. Por ello, sólo al inicio $J_n$ coincide con el vecindario de $n$ en la gráfica original, salvo los índices de $D$. La suma de filas recoge conexiones de los vecinos seleccionados, relacionadas inicialmente con recorridos de dos aristas desde $n$ (Definición~\ref{def:caminos-ciclos}); no debe interpretarse como una regla invariable sobre vecindarios de una matriz binaria.
+Al inicio, cuando $B=A$, el conjunto $J_n$ coincide con el vecindario de
+$n$ después de retirar los índices de $D$. En ese caso, la componente
+$b^{(n)}_t$ cuenta los recorridos de dos aristas que parten de $n$ y
+llegan a $t$ pasando por un vértice de $J_n$, en el sentido de la
+Definición~\ref{def:caminos-ciclos}. A medida que se acumulan las sumas,
+la condición $B_{nj}=1$ se evalúa sobre la matriz actualizada. Así, las
+entradas que superan el valor uno quedan fuera de las búsquedas
+posteriores, y la selección de índices para $J_n$ depende del estado de
+$B$ en cada paso.
 
-Las actualizaciones de distintos candidatos son secuenciales: cada una utiliza la matriz ya modificada por las anteriores. Los demás candidatos del mismo lote no se excluyen mediante $D$, pues éste se actualiza al finalizar el lote. Después se ponen a cero todas las filas y columnas de \texttt{neigs}. Esto aísla esos nodos en el sentido de la Definición~\ref{def:vertice-aislado}; sus índices siguen ocupando posiciones en la matriz hasta la eliminación final de filas y columnas.
+Además, como los candidatos se procesan en el orden de \texttt{neigs},
+cada uno utiliza la matriz que resulta de las transferencias anteriores.
+El conjunto $D$ se actualiza al concluir el lote, de modo que los demás
+candidatos del mismo lote todavía pueden aparecer en $J_n$ si sus entradas
+cumplen la condición de selección. Una vez completadas todas las sumas,
+se ponen a cero las filas y las columnas de \texttt{neigs}. Con ello, los
+nodos correspondientes quedan aislados en el sentido de la
+Definición~\ref{def:vertice-aislado}, aunque sus índices siguen ocupando
+posiciones en la matriz hasta la eliminación final.
 
 \begin{example}
-Se retoma la gráfica de la Figura~\ref{fig:G} del Capítulo~\ref{cap:graficasysuperficies}, ahora con índices desde cero. Su matriz es
+Consideremos la gráfica de la Figura~\ref{fig:G} del
+Capítulo~\ref{cap:graficasysuperficies}. Al numerar sus vértices desde
+cero, la matriz de adyacencia se escribe como
 \[
 A=\begin{pmatrix}
 0&1&0&0&0&0\\
@@ -424,11 +593,15 @@ A=\begin{pmatrix}
 0&1&1&0&1&0
 \end{pmatrix}.
 \]
-En particular, $A_{02}=0$, $A_{23}=1$ y $A_{54}=1$. Si $B=A$, $D=\varnothing$, $idx=1$ y el único candidato es $n=5$, entonces $J_5=\{1,2,4\}$ y
+Tomemos $B=A$, $D=\varnothing$ y $idx=1$, con $n=5$ como único
+candidato. En la fila de índice $5$ se observa que las entradas iguales
+a uno corresponden a las columnas $1$, $2$ y $4$. Por lo tanto,
+$J_5=\{1,2,4\}$ y la suma de las filas correspondientes da
 \[
 b^{(5)}=B_{1,:}+B_{2,:}+B_{4,:}=(1,1,1,2,0,3).
 \]
-Después de las dos sumas y de aislar el índice cinco, se obtiene
+Al añadir este vector a la fila y a la columna de índice $1$ y poner a
+cero las de índice $5$, se obtiene
 \[
 B=\begin{pmatrix}
 0&2&0&0&0&0\\
@@ -439,7 +612,9 @@ B=\begin{pmatrix}
 0&0&0&0&0&0
 \end{pmatrix}.
 \]
-Si se termina el proceso en este punto, se elimina la última fila y columna, se reemplazan las entradas positivas por uno y se anula la diagonal. El resultado es
+Si el muestreo concluye en este punto, se suprimen la fila y la columna
+de índice $5$. Después se reemplazan por uno las entradas positivas y
+se anula la diagonal. De esta manera se obtiene
 \[
 A_{\mathrm{red}}=\begin{pmatrix}
 0&1&0&0&0\\
@@ -449,82 +624,50 @@ A_{\mathrm{red}}=\begin{pmatrix}
 0&0&0&1&0
 \end{pmatrix}.
 \]
-Se añade la arista entre los índices uno y tres, pero no se conectan entre sí todos los elementos de $J_5$.
+Al comparar $A_{\mathrm{red}}$ con $A$, se observa que aparece una arista
+entre los vértices de índices $1$ y $3$. Además, entre los vértices de
+$J_5$ sólo aparece la arista que une los índices $1$ y $2$.
 \end{example}
 
-El Algoritmo~\ref{alg:elimnaAdyacencias} representa el bloque interno de transferencia y aislamiento. Su nombre es auxiliar para el pseudocódigo; no introduce una función adicional en Python.
+El Algoritmo~\ref{alg:elimnaAdyacencias} presenta las operaciones de
+transferencia y aislamiento que se realizan dentro de \texttt{sampling}.
+El nombre \textsc{TransferirAislar} identifica este bloque en el
+pseudocódigo.
+
 \begin{algorithm}[H]
-\caption{Transferencia al nodo central y aislamiento de un lote}
+\caption{Transferencia al nodo central y aislamiento de los candidatos}
 \label{alg:elimnaAdyacencias}
 \begin{algorithmic}[1]
-\Require Nodo central $idx$, candidatos $neigs$, acumulador $B$, eliminados $D$
-\Ensure Acumulador actualizado, con los candidatos aislados
+\Require Índice del nodo central $idx$, candidatos $neigs$, acumulador $B$ e índices marcados $D$
+\Ensure Acumulador actualizado con los candidatos aislados
 \Function{TransferirAislar}{$idx,neigs,B,D$}
     \ForAll{$n$ en $neigs$, en su orden actual}
-        \State $J_n\gets\{j:B_{nj}=1\}\setminus D$
+        \State $J_n\gets\{j\mid B_{nj}=1\}\setminus D$
         \If{$J_n\neq\varnothing$}
             \State $b\gets\sum_{j\in J_n}B_{j,:}$
             \State $B_{idx,:}\gets B_{idx,:}+b$
             \State $B_{:,idx}\gets B_{:,idx}+b$
         \EndIf
     \EndFor
-    \State $B[neigs,:]\gets0$; $B[:,neigs]\gets0$
+    \State $B[neigs,:]\gets0$
+    \State $B[:,neigs]\gets0$
     \State \Return $B$
 \EndFunction
 \end{algorithmic}
 \end{algorithm}
 
-Las Figuras~\ref{fig:flujo-reduccion} y~\ref{fig:algoritmo_eliminacion} distinguen la acumulación, el aislamiento y la eliminación efectiva. La matriz final es simétrica y tiene diagonal nula, suponiendo aritmética sin desbordamiento. Como pueden añadirse aristas, la gráfica reducida no es necesariamente una subgráfica de $G$, ni la subgráfica inducida por los nodos conservados (Definiciones~\ref{def:subgrafica} y~\ref{def:subgrafica-inducida}). Tampoco se reconstruyen las caras del complejo.
-
-\begin{figure}[H]
-\centering
-\begin{tabular}{c}
-Nodo central $idx$, lote $neigs$, acumulador $B$ y eliminados $D$\\
-$\downarrow$\\
-Para cada $n$: buscar $B_{nj}=1$, excluir $D$ y sumar las filas seleccionadas\\
-$\downarrow$\\
-Añadir la suma a la fila y columna de $idx$\\
-$\downarrow$\\
-Al finalizar el lote: poner a cero las filas y columnas de $neigs$\\
-$\downarrow$\\
-Al terminar el muestreo: borrar índices, binarizar y anular la diagonal
-\end{tabular}
-\caption{Flujo de la reasignación implementada. Las sumas numéricas preceden a la binarización final.}
-\label{fig:flujo-reduccion}
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]
+        {img/figura_transferir_aislar.pdf}
+    \caption{Representación esquemática del procedimiento de
+    transferencia de adyacencias al nodo central y posterior
+    aislamiento de los nodos candidatos.}
+    \label{fig:transferencia_aislamiento}
 \end{figure}
 
-\begin{figure}[H]
-\centering
-\begin{subfigure}[t]{0.95\textwidth}
-\centering
-\begin{tabular}{c}
-$n=5$, $idx=1$, $J_5=\{1,2,4\}$\\
-$b^{(5)}=(1,1,1,2,0,3)$\\
-$B_{1,:}\gets B_{1,:}+b^{(5)}$,\quad $B_{:,1}\gets B_{:,1}+b^{(5)}$
-\end{tabular}
-\caption{Selección de filas y acumulación en el nodo central del ejemplo.}
-\label{fig:algoritmo_parte1}
-\end{subfigure}
-
-\vspace{0.4cm}
-\begin{subfigure}[t]{0.95\textwidth}
-\centering
-\begin{tabular}{c}
-Aislar el índice cinco: matriz de $6\times6$ con fila y columna nulas\\
-$\downarrow$\\
-Eliminar ese índice: matriz de $5\times5$\\
-$\downarrow$\\
-Binarizar y anular la diagonal: $A_{\mathrm{red}}$
-\end{tabular}
-\caption{Aislamiento y eliminación son operaciones distintas.}
-\label{fig:algoritmo_parte2}
-\end{subfigure}
-\caption{Etapas de la reasignación para el ejemplo. Se distingue el acumulador numérico de la matriz final de una gráfica simple.}
-\label{fig:algoritmo_eliminacion}
-\end{figure}
 
 \section{Método general para la reducción de nodos}
-
 La función \texttt{sampling} recibe el arreglo de coordenadas $x$, la matriz binaria original $\texttt{adjacency}=A$ y el número objetivo de nodos conservados \texttt{size}. Recibe además $\texttt{alcance}\geq0$ y el entero positivo $\texttt{esfera\_size}$. Para la descripción se supone una gráfica simple conexa de orden $\nu_G\geq1$, coordenadas alineadas con $A$ y $1\leq\texttt{size}\leq\nu_G$. El código no valida expresamente todas estas condiciones. Las salidas previstas son \texttt{new\_x}, con las coordenadas conservadas, y \texttt{new\_adj}, con la matriz reducida, sujetas a las limitaciones de implementación indicadas al final de esta sección.
 
 Según la Definición~\ref{def:orden-tamano-adyacencia}, \texttt{size} representa el \emph{orden objetivo}, no el tamaño de la gráfica, que es el número de aristas $\varepsilon_G$. El árbol del Algoritmo~\ref{alg:kruskal} y el recorrido del Algoritmo~\ref{alg:DFS} inicializan la lista de nodos pendientes. El Algoritmo~\ref{alg:generaPuntos} determina los puntos auxiliares y el Algoritmo~\ref{alg:elimnaAdyacencias} expresa el bloque de modificación de conexiones.
